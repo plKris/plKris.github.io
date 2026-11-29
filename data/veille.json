@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:38:17.954422+00:00",
+  "updatedAt": "2026-11-29T15:40:05.536098+00:00",
   "themes": {
     "articles-theme1": [
       {
@@ -35,30 +35,30 @@
         "description": "1Password victime d’une intrusion par le compte GitHub d’un employé, code et données de clients copiés IT Social"
       },
       {
-        "title": "L'IA va-t-elle rendre le no-code obsolète ? - JDN",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVU2SjVnOUhkUm43MkE0dHdCMDhOREd0ejBmNy16WHBLSk95eTZlclhaWU5qd2dQVGpNdnkzQnQ1RF80eTBIR0VGZmJCNXZYbzlZX1duX3dLalRNRFpxSENNVmNWbUhTSDM4aTIzaUJrYktOZ2VsRmg2OW1iUnhFLXhwWjJtVHQzN05zd0VtXzVEZHFLa2t2MmNOdGR3MmxyMW5WTkhQdWc?oc=5",
-        "pubDate": "Wed, 25 Nov 2026 10:17:43 GMT",
-        "description": "L'IA va-t-elle rendre le no-code obsolète ? JDN"
+        "title": "Claude Code : Anthropic reconnaît avoir fait fuiter les adresses e-mail de ses utilisateurs - Cyberattaque.org",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcF95NW5sc19kQ0FNRmNNbnNYVHBobzc4d1F6ZU0wMXpOLXVyNjlVeFlZNGpsSkJJa295V2NCaUN6S2pEVWtzdm9uTElqX0hVa1d2RzJLbXdSdlhDWmp1OE0xLURfeXYwWktZZ1c4RExUOHpVcndlNVBJWV8wOWFwOVhfaUgtbEc3YUZwazVxSDNmMUVNZzVQUExQYWQ5MERIUXhtV19yVWZsbmZLVlN6YjJ4OVpPdFVkQi00?oc=5",
+        "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "description": "Claude Code : Anthropic reconnaît avoir fait fuiter les adresses e-mail de ses utilisateurs Cyberattaque.org"
       }
     ],
     "articles-theme3": [
       {
-        "title": "« Le matin, je fais cuire mes oeufs, mon bacon, et je prompte, je prompte, je prompte… » : à San Francisco, ces développeurs qui ont vu leur métier percuté par l'IA - Les Echos",
-        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUHBXYjhZRG9rSVF6MVJOQU9nN1RmX0ZWY0JUUC00dVRVQU9yaVY1Q3FGcmVOaDhiQkxjdkNoanh1aThzckhvNkZsQnhUa3czeUNXLWlyQ3h6dnVqMmRHRDZnUFlhY1VyWUVSaHJLTWdwSnItVDJXYWwtdUhRTi1BcjU2elZkNEs0X1pKRVNES1ZHOVhyR1NYWkpEOXlDSm5uenV2R0ttWVJoSkFPRUw2THBfWDNULUNmLWVKaXFVbjZWazFBSFZ0V1duX0N0S29nQzFqU0U2UjFMbW4xeEU4WE1BUVFncHpzVGxFQmQyajlTVk0tdnE2R2lucHVVYTZvWXN3dGVkb0F1akhWZmRkbzUwbHJLS1ZHSnVLaEhHZTZOWU5BR2w1WGQ2aU5hdm1PblptNnY2Z1pycGFvYU5BZA?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "description": "« Le matin, je fais cuire mes oeufs, mon bacon, et je prompte, je prompte, je prompte… » : à San Francisco, ces développeurs qui ont vu leur métier percuté par l'IA Les Echos"
+        "title": "Comment l'IA bouleverse les métiers du développement logiciel - Les Echos",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGQwTno3VzNKSWotWmNxS2ZPVjdSbnlIZUpERk9LdXc5Qk9GNVhWdFYxNzZCVUk3bkFiUHpfVDNyZ09yWDNhOUtNZ2pIVmpqV2x5WXpYSV9FWGp6NXZ4LUlaMXN0bGlmeldnVUVwdDhHSEk5d2YyZUdBUm1OUFRRTmFLUF9iSDlKVEEwQWZHa2lJcEJSS21MTEJGd1psWGkteFlHcTB4UE5taEE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 09:55:09 GMT",
+        "description": "Comment l'IA bouleverse les métiers du développement logiciel Les Echos"
+      },
+      {
+        "title": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle - Ouest-France",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQRzFwSGVDT2NfSExvdm4tUFZfMFE1aEk3LUxad094Z2JhUVBwZkFJRUlXWURMWVRTczlpY0NkWVF6dDR5U2JyQk1vWmZwRzY5ellwUWlnMUplMHlrdkk2TkhmeTJBanRMU0hOWG9CbnIzRTVLOHlhNjJudks4N2lpVHM3WXB1bzRhcklpaVBiNmdUSmlZb3d4MjYtLTY5TDR6bnhybW55UElnanhMOTQ3YXI2bzhIYlpvSUYtOWhERE9QQ244UGtBS3V3dzc1R1c2VllBVlZ5V1ZkOFhESmFmSlJ2Y1gxUFJDZmdkdXZla0d0RGI3UDIybmZPMExJNENTaWRZVzRkbEpiMTh4LVhtRHR6X0FpRjMzc3FOQkRRak9VYXFfdkYxMVdEVGdOcklaXzF2clRRbTZrSzVtYXFBNHZ0dXRHTVZYekE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 14:49:20 GMT",
+        "description": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle Ouest-France"
       },
       {
         "title": "Ces métiers où maîtriser l’IA devient indispensable pour être recruté - 20 Minutes",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVS1VWlhSWnFJUTBJemNncTlhLUlLei1jb21VLUtVR29mZGJMSXl0SVRpUDV6cHhBVEllLXo1R0JGb1hCV0NEUHpmV29xSWx4SERVWmZtZjN4dXFvZVNUOTc5bEY4Y1EwdndPcjlVLXBzSTQtenpSTllmcmZYSjN4dE9xRzVfSm94azh1bjcxOTR3VzNmZmkzTy15b0JWWE5HRFpCdktkWW1aTnYtSzdSbVhzV05fMDFROE53QQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
         "description": "Ces métiers où maîtriser l’IA devient indispensable pour être recruté 20 Minutes"
-      },
-      {
-        "title": "3 idées reçues qui freinent l’adoption de l’IA générative dans votre entreprise - IBM",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTFUQXhneW5UMVM5NjY4bERvVlk4VFp4b1J4UDM5dG5NQ2Y3Q0V1ckoxSVA5b1lBbVRNcFY5dWNYS2tQM0FFTFY4Qy04LXQ1eVdiNTBRVVp5VnB4VVVvYlo4Z3hYUkNCTWhldUtIX3pzZXdJTUdUeHdrOEZjNVVrUUVNamwtRkstNzdqdi01Z2xsc0pmOC1FMjNHUGZoREtWQVE?oc=5",
-        "pubDate": "Sat, 14 Nov 2026 20:57:37 GMT",
-        "description": "3 idées reçues qui freinent l’adoption de l’IA générative dans votre entreprise IBM"
       }
     ]
   },
@@ -76,16 +76,10 @@
       "description": "Comment l’IA dynamise les pipelines CI/CD shift-left IBM"
     },
     {
-      "title": "« C'est la fin de la récréation » : la flambée des coûts de l'IA, nouvelle préoccupation majeure des développeurs - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRG00M2kyZVpKeW5zV21NSDR1T1FyaDRlT0tIaWJPZzJ5OXVYX3JWV2lGM1hkUE5JRnc0dXRHaVk5Qi12NFU5Wmd3QlNaTk5od0tXMVVzWUlPckZPc1BZSzdjdERuR0dXVmFRT3Nsd1dPYkNaT0p5SllYWURLNmpBakNZY3p1aG0wcEJ6LUZRZ2pYdmp5UmtqRm9hamhkaW51eDZ6UFFLRUdVVzZXWnJTbnQxNW1PeTZOUVBLazVTejFnYTVOSXNCWDBuX3MtTFRabEJDR3lHLVZTc1dHeHdzQ2tWaXd1WnpvbmFoMmlKdzAwWjNXY2h0em9nQnlERDBXci1IUA?oc=5",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "description": "« C'est la fin de la récréation » : la flambée des coûts de l'IA, nouvelle préoccupation majeure des développeurs Les Echos"
-    },
-    {
-      "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - IT Social",
+      "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - it social",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTHVISnVJa0ZsMTFKNzFkc3FRZTJsbV9LSDR5Ui0zOHZuS1RPODkteU84aTZRalZPRExIaVE5bE1DcmJvU0U1ZEZ6Y0hJZ0xtMGJmaU1RWlNoNkRidU5TNDJBTjVXc3FOSmg4aUZqZE5xRFl4MEhNUGNuN0REd1BvYXRXeWpqNXJHN1d6WjZKLVNSOGdnNVdfdkVVenRBb0lEbGRzVGVtZjljMi14b2hScFBGVUhGcVNIM3QtSkp5bnRnRXUwVzVsLVZSMjRkb2xlUTFWUDg1aHAzdnd1OFE?oc=5",
       "pubDate": "Wed, 25 Nov 2026 14:00:08 GMT",
-      "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
+      "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés it social"
     },
     {
       "title": "8 prédictions sur les menaces 2027 - Programmez!",
@@ -94,16 +88,16 @@
       "description": "8 prédictions sur les menaces 2027 Programmez!"
     },
     {
-      "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès - Le Monde Informatique",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNczlhLW9pNW5zSXZMLVF5MS12U0ZJRHk0SFRrMGVYMnlJUlNod3BQTjdSTmNQbk51UGM0MWhvbmY1bzhiak8zTVk3UElaTEswWWt3Uy1DQWhPNk9veE9TQ3EtdkhDRGxMQ1VJbUNrOVFCNVNGMS0wclFhZUJEY2JjS1NXcEhCeDZUdmtObGVMaU41T3FhVnVtTXNlOEd5VlA0NjhNLWUyM0w4cVJzWVRBMWhDeEdrSDgtYkJtQnN5VkFjVnFOQ0hhMFpqS0otUldLOFpkRk9RTXBHRjhFdmEwbGlkd3NWaGtfcE5yX3BLNUFpRzI0QTN6bkJUeEVUUEotc1R3?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 09:56:54 GMT",
-      "description": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès Le Monde Informatique"
-    },
-    {
       "title": "Dites oui au MCP, en toute sécurité : guide pour gouverner les agents de codage IA avec Evo ADS - Snyk",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAydEk3TnpwanA4ckJnby1iemp6SzdmOThkQTNFTnVDdE5CdWdmekJhWVl1Rkh0SkxTR0stVktsX29OSzhoaE1fOENLYWRsVWtXZ2dPcTFXWm4yZVloc19uZVA4VWJ4RFp2WTVZ?oc=5",
       "pubDate": "Mon, 09 Nov 2026 17:56:01 GMT",
       "description": "Dites oui au MCP, en toute sécurité : guide pour gouverner les agents de codage IA avec Evo ADS Snyk"
+    },
+    {
+      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Investir Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Investir Les Echos"
     },
     {
       "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
@@ -124,28 +118,16 @@
       "description": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano Mon Carnet – de l'actualité numérique"
     },
     {
-      "title": "Cyberattaque contre Trigger.dev : des accès sensibles de clients compromis - Cyberattaque.org",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3dQQTRSaE5JTHhmOGZhMFRiSTFRdmtoLWxPV3pDemVJUGp5SXBqbG1OQzBzVVhNUWJwUzQtWlh5U0lCclVBTE9pUUxtcU5IRzhwZ1ozZWVzblJHTUM1ajZvbjZDZzB3TEtFTWctN2dSNTFIbDdDd1ViZ09veEhTdU1OUVVfRDc1TnZfcHRkTWV2UkY1dlk2QmxrMkRSTndKX29MQQ?oc=5",
-      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "description": "Cyberattaque contre Trigger.dev : des accès sensibles de clients compromis Cyberattaque.org"
-    },
-    {
       "title": "AI est à la fois une cible et un outil pour l’acteur malveillant​​ ​ - Recorded Future",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5US0p0TjVJclhDZlpyYWwyR0ZpNHhGWlRGbFMwTEhiekxmYTZCOFNHYm1QYkNhQWxCMU9rOUZvb2xaQW90VHRRcVhhUjIybHNGZlhXS3haWk9OZ3BJZ0ZqTzBhUmtMek5xUTVvb1RINGtudFZPU3pfLWRB?oc=5",
       "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
       "description": "AI est à la fois une cible et un outil pour l’acteur malveillant​​ ​ Recorded Future"
     },
     {
-      "title": "MegaETH devient MEGA : 30 millions de dollars pour lancer un marché d’inférence IA - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuMFdTa2lzOTRQYm9UdDN6WV9ZZlJLSzBBOU9JeWxjUl9QX3Q1RlFJdzJGYjIwNlA3OHVkc3hpZzJ3ck1BX0owVU9lUkxvNVBYR0x5Y3BtTzdIZThMZnJvekJCNGtDbXNjUFQwMg?oc=5",
-      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "MegaETH devient MEGA : 30 millions de dollars pour lancer un marché d’inférence IA TradingView"
-    },
-    {
-      "title": "Harriet Farlow appelle à fixer le risque acceptable pour l'IA - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDVoNGNNVWxOc0hETVZaTjhtOTBnLVMxdTZaYUpfaEdOWDhLYVNLdi05SG9ZLWNVbUpWalI1X3hja0lGM21zbVZhNllJODJucnRydzR6c1JfM3NuQTdEYWVtOEZQVFd4ZzYyYTJxOWJlazhDQkRkcmdHTXJKZW1TYmc2R2ZienFJQWpWQldmYmt1UW1QbzZr?oc=5",
-      "pubDate": "Fri, 20 Nov 2026 19:28:59 GMT",
-      "description": "Harriet Farlow appelle à fixer le risque acceptable pour l'IA Brief IA"
+      "title": "Les développeurs de Zcash exhortent les utilisateurs à migrer 2 % de l’offre de ZEC pour accélérer le retrait du pool Sapling - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VS0Y3bXFqZG90b2J3YWVWMmFBQjEyUmR4R1BuYWJ5QURnRVM0cWduMVZuakNpdUU4V0Z0ZHZVa1E1b3dBT3l2Tmcza2VVQ0J6Q0VhN0tzZEtITklsUkl4SWFfWDVJZlREaEd2eEt0OA?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 10:15:28 GMT",
+      "description": "Les développeurs de Zcash exhortent les utilisateurs à migrer 2 % de l’offre de ZEC pour accélérer le retrait du pool Sapling TradingView"
     },
     {
       "title": "Dangers de l’IA | Pour la suite de l’humanité - La Presse",
@@ -154,22 +136,40 @@
       "description": "Dangers de l’IA | Pour la suite de l’humanité La Presse"
     },
     {
-      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Investir Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Investir Les Echos"
+      "title": "Le risque de crédit de SoftBank atteint un plus-haut de quatre ans, l’action s’effondre sur fond d’inquiétudes liées à l’IA - Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMG5qbVZLVGNoVlpSLXdKNnpiQk82aG9OT3YwaWpIaTIxeXJWUTF4VWZ4UkhXQ2FuVzFtZDdOblUzY3RzaUZROE04bS1zVlduRkpiNHV5dWlCclFZRmNvU0VuMjduZldaNlIwWi12Z3dPdUhNWXl3NElnSGw3ZWIzUXJ2SkUzVFVzcUdQRU9Geks5UTAycmhjWURHeVg0bDFoUnM5RHk5VHNFYWJxX2drbGMtT1lwV0dlZC01U21MTE95cnZxTlVydFl1bEs4VnhzWjV1Y2d4Ykl2SDNUV1N3S2xYODBUOWN1RG9oZEtOOA?oc=5",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "description": "Le risque de crédit de SoftBank atteint un plus-haut de quatre ans, l’action s’effondre sur fond d’inquiétudes liées à l’IA Zonebourse Suisse"
     },
     {
-      "title": "Puces Nvidia : les restrictions américaines poussent la Chine à bâtir ses alternatives - InformatiqueNews",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUhFNjFuVDhPQUgySV9peU9uWTI4b0RuWVRTLXlsVFR5MzhVZXFJaW9YRnlBSDIwaGtDbV9jUWRKWkJVR3RYWEhNN2pVMHN5a0c0TDc3dGc0aGxlbHNBcFNfMHVpelVIMHVJTThCYk9kYkY5UXBwMTRnaTZDa2psNzdBYlE5RVcxWkw2ZHJtQ3JGLVBmVUE?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 06:30:00 GMT",
-      "description": "Puces Nvidia : les restrictions américaines poussent la Chine à bâtir ses alternatives InformatiqueNews"
+      "title": "Google Play, adresse publique pour les développeurs - Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2tRam52ZjZVaGtTcWlHTU9JNmxCVXJwdWZsaGlvV3hDMnFkNUNLM1ZXUjhLeXBqb0sxUDUxWXA0bzdoMlE1VHRyT2RtNTQzYmpWWjVBdklkWVpFU1ZkU0hqS3R1MDFRVm82dndoSkZKS0J6YVNObC01YVpmNHN3ZXVKREFBRU5ETE15Y0N1Y1EwMURPQlRMSUJoaFBMRk0?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 17:15:57 GMT",
+      "description": "Google Play, adresse publique pour les développeurs Meteora Web"
     },
     {
-      "title": "IA : le recrutement face au risque de tarir l'expertise - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGphM3hoN2RhOHNua2lpcEMwdGotMlZJM3VMb2xreTcwMjhzMWxJdkRmSWEweXc2N0NkUUxzTTBWUW9oUE9DRVUwN0RCM3FxNGplaExoSm1UNGJHWU5xd01WRXlEQzJ5ZGJxWHNYcjUzbzc4Ulk4RzNuUDN3OEotWGVDelBGUUt4aF9fdQ?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 09:34:50 GMT",
-      "description": "IA : le recrutement face au risque de tarir l'expertise Brief IA"
+      "title": "Claude refuse de recréer des jeux, même quand le développeur veut réutiliser son code - Pause Hardware",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAySXN1NUxYQnR5WUZaNjdwakx3LVJCQWV5QzBEUWpLM1JYVGVXUjh3bUl5NUEzRFNDc2h1QWJRbm5NMERZVWMzbTZSOVpXNUExTU5OVXJpemFKdWtxaHFib3Zid2xISHFyV3lOSDJWcDNMU3lDYWREbA?oc=5",
+      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "description": "Claude refuse de recréer des jeux, même quand le développeur veut réutiliser son code Pause Hardware"
+    },
+    {
+      "title": "Pourquoi la puce RTX Spark de Nvidia risque bien de changer la manière dont on utilise l’IA ? - Frandroid",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTUNaRHMtN2dTelNhNXk1aGYwb0Y1aXFBX0hWdHJjMGVSZWZmX01hRWRCb1dlaW02anJqa1Fhay1QckdfZ1o0djVHS1Y1SXhzbUstQTBzdUQ2Wk1SeUFyVUE5SmVpTzV4TEVyeENkbnJsbFk1RGdUcWZybWtoUFRmb3pwT0RDRFpTRmIzWUhyVmdZNWFpM19Qb0FZWHVFVGI1d2xUTDd5V2VWVGdFb05ucHFfd1k1cTY5UERrM3lSU2F3Z1dOQXVXU0o0eGhHOTZWOXBuWDc5Wi00d3RyQnVZZnBxcTBINEFVem04TnNKZE9HRWdUeFE?oc=5",
+      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "description": "Pourquoi la puce RTX Spark de Nvidia risque bien de changer la manière dont on utilise l’IA ? Frandroid"
+    },
+    {
+      "title": "Libre et open source express: apocalypse de vulnérabilité, entrep ... - ZDNET",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNzFaMGUya0Z0Z3BwdEd2WmhkQXltZDVtWEV3WlhFTktzYWtFNG0xVUFWTnhvdlZtdDF1WDE4dmJVci1DTWpvSmJmZ1dZdmxLbUZqV0F4bGVkeUd0VjhGejdWTmdCQURmUlIyWDM2ZlpqeVhaeUdLdjdnTG1iUHByUjB3TUtvVWJKVHZSWFpZTWxkV2ZkbC1YS1o5b1ljTVNfNHppZ3BTdkxIeVl4cmVNR0xDSVRKOHUzX1BqRTBIaUxod0QtZzV1V1Q1eS1ZTU0yaDllSnoxcFNjZU95V0hpOEdWSHVRNFFPWmNrb1JpSVMyNl9yRHVSS1Nsbw?oc=5",
+      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
+      "description": "Libre et open source express: apocalypse de vulnérabilité, entrep ... ZDNET"
+    },
+    {
+      "title": "Gartner : l’IA rebat les cartes des talents… et fragilise la relève - ITforBusiness.fr",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVWFCbTJ3Y19veS1lNTRfOEJ1NDBpTGZfWlhKNDVNVkprUW51VWE5Q25VSHNMZTV6V0QxTU5vTzhYdFdTM2gyZ0E2dklZanQtNGs4RkZ2V1dVdS1mNk0zRXR4aERKSnA4MjNJTXBjeWpzZlJUeERHNUotSWE3WEE?oc=5",
+      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "description": "Gartner : l’IA rebat les cartes des talents… et fragilise la relève ITforBusiness.fr"
     }
   ]
 }
