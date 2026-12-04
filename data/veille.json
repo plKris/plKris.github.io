@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-03T07:40:25.094912+00:00",
+  "updatedAt": "2026-12-04T14:58:18.491133+00:00",
   "themes": {
-    "articles-theme1": [],
+    "articles-theme1": [
+      {
+        "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité - Le Monde.fr",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 01:41:27 GMT",
+        "description": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité Le Monde.fr"
+      },
+      {
+        "title": "L’Appel de Paris pour la sécurité de l’intelligence artificielle - Le Club des Juristes",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjVfRVZOOGJ4T2JLQ0d3ZWw3Q2piSHRpSExySzNjYzV0ZmJwRXFadzJKWE5hQlQwb2tHOC1OZGlIdk03a1RNaDFWQjM3ZkVhSFkxQnk5elpEMDdBWC11dE5fQTdKZzVSa2h0b1o5VzN0bU9maWNpZjFEZzRNeW05Y0VaZUQ5Q25ZNjJkWkJ1RGZzNnFkMGNfOTZSSHR5aUVyeVZoZG9kbnp4OHRWRXgxZ0ZUdEZrRExUOEZYb0VR?oc=5",
+        "pubDate": "Thu, 03 Dec 2026 14:19:01 GMT",
+        "description": "L’Appel de Paris pour la sécurité de l’intelligence artificielle Le Club des Juristes"
+      },
+      {
+        "title": "Il veut que l'IA ralentisse et commence par se l'appliquer à lui-même: le patron d'Anthropic repousse le développement de son futur modèle par mesure de sécurité - BFM",
+        "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQS2NyaURscHBtNHVfNU5nTUVJc2lYN0F6eUNSZVhzZEtnTzVjTVFNQTJ2ZG0wWkRCZU80Mll6bC1mbDN3X2dEZG54dTZoX0F3TVNXT0dnQ0Y1RXpud1o3emotRUZuZE03UVVwTUd4TVJYYnFCb0NwSFJOWDdrbWFRb1YzYml5M2Jra2w2LW5aZC1KaUd5azE0QjlueHBaM21TX005bFlBQjJUWnU3ejdIMmZoanppSG9TQUFoLTRWMjV5OHVWRWNVM0dDVjdtdTBMTEN6dzVUeVotWG5ncGx3Q0xJeVY2YXR0MFVLclJDNWREUklJSGxjNUlBMnl3QURYRnJTckpILU1WY2F6cEd2NXZTT3N4eTkzWG5wWkI4NXNCYjI5UnZ2Z2RRaHBpS2dQTF9nRElZc2REVExHUkNnOUd0SHdabmNMemZqbTVIWnhySjBo?oc=5",
+        "pubDate": "Mon, 30 Nov 2026 17:42:33 GMT",
+        "description": "Il veut que l'IA ralentisse et commence par se l'appliquer à lui-même: le patron d'Anthropic repousse le développement de son futur modèle par mesure de sécurité BFM"
+      }
+    ],
     "articles-theme2": [
       {
         "title": "Jev : une IA plus rapide, moins chère… et plus sobre ? - Pour la Science",
@@ -16,10 +35,10 @@
         "description": "Avec Project C2, AWS traque les bugs logiciels que l'IA ne détecte pas Le Monde Informatique"
       },
       {
-        "title": "1Password piraté : le code source et des données clients dans la nature, mais les coffres restent inviolés - MacGeneration",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWUJsbjdfVHo4NkJGTU9MNHhBT3F0VFN1RzdoM1p5OE5tb2J4Mi0zVUFiUlp2WHVlNmd5VmF3aFh6SjJELU4zMEZNV0JpU1JQT1k2VTBzQjR3Ymh6TVI0dmx6VVpaSE5GSXBxUFAteGswUy0zcVlsTFZhS2g1VjNqTUNXZENocjc0UHhQWjhKRkU4ZnJDaFcxTkFfYVV0bjVOcnpMZnhhTWpJejR4UlZGNWY0WlJoQ0tzUDdBOWg3SzRXRk1lWnBNTnhwdnpHeEZrdWgxZkVyeXlFVk9Edk1DTmxn?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 06:30:00 GMT",
-        "description": "1Password piraté : le code source et des données clients dans la nature, mais les coffres restent inviolés MacGeneration"
+        "title": "Jeff Smith explique pourquoi le code généré par l'IA diverge des règles propres à chaque dépôt, avec des données sur les PR - lefilia.fr",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUUE3NFh4MEozRWZvWUU2c243VDlKZVRNVXVTeV8zQXBWY2RER0VKV2tRcGhrQU02RlgydXV1SG1uWnNzc1FMQXhJOHVRWXBDUHJsTVRNbFY3dDgyWjBPVzdHaDFxWmdjZmtpOFZYblYtXzBNV093Ui1kMWJoZFh4Q0NuZFdaWUhmSEZtWDgtS0NYeW5XT0JqWWVGOGR4c3Uwc0xEUWFPdVBQbnpGSk90dk40MjdmczFqUFVnRDdWRXp3VXFTNmJfUndHV284WVg4VjlUUEJtUFpXVUttTkl6TEFiQnpyT01rTmQ1WXhNUjE3UGM?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 11:30:38 GMT",
+        "description": "Jeff Smith explique pourquoi le code généré par l'IA diverge des règles propres à chaque dépôt, avec des données sur les PR lefilia.fr"
       }
     ],
     "articles-theme3": [
@@ -30,25 +49,25 @@
         "description": "Comment l'IA bouleverse les métiers du développement logiciel Les Echos"
       },
       {
-        "title": "Développeurs : comment l’IA transforme le métier - Libnanews",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90MmlzanJsOGFMcjRQY19pbkdOZGpLQU1OdDFmT1lJQXlsYjI3VVlyeEJwV0VyZ201STdXRGVSUjZKajBwMmFESDJWbjRFb2dLLUFTQW5yeGc0N3VNVTZ0OGV2bGR0bG5QaVFuVWdkVkk2ajRNR19r?oc=5",
-        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "description": "Développeurs : comment l’IA transforme le métier Libnanews"
-      },
-      {
         "title": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle - Ouest-France",
         "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQRzFwSGVDT2NfSExvdm4tUFZfMFE1aEk3LUxad094Z2JhUVBwZkFJRUlXWURMWVRTczlpY0NkWVF6dDR5U2JyQk1vWmZwRzY5ellwUWlnMUplMHlrdkk2TkhmeTJBanRMU0hOWG9CbnIzRTVLOHlhNjJudks4N2lpVHM3WXB1bzRhcklpaVBiNmdUSmlZb3d4MjYtLTY5TDR6bnhybW55UElnanhMOTQ3YXI2bzhIYlpvSUYtOWhERE9QQ244UGtBS3V3dzc1R1c2VllBVlZ5V1ZkOFhESmFmSlJ2Y1gxUFJDZmdkdXZla0d0RGI3UDIybmZPMExJNENTaWRZVzRkbEpiMTh4LVhtRHR6X0FpRjMzc3FOQkRRak9VYXFfdkYxMVdEVGdOcklaXzF2clRRbTZrSzVtYXFBNHZ0dXRHTVZYekE?oc=5",
         "pubDate": "Sun, 29 Nov 2026 14:49:20 GMT",
         "description": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle Ouest-France"
+      },
+      {
+        "title": "Se former aux métiers du numérique avec Paris Code - Ville de Paris",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWljUjZUZW9PN05fS2VGSzk2SVFSVmlsalFTNFFKOU9wdEpXLTVvUmdLMUczV2dvd2R5dVh5SjBmV0hfcTJhQy1yTGlHSDRHS0kzZ1htMS1CYXdpMGNkNXFSa3FfLTFrV0RFVEZjU19oLWRnVXBfMTNKMHl4c09Eakt5bjVkNkl4?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "description": "Se former aux métiers du numérique avec Paris Code Ville de Paris"
       }
     ]
   },
   "global": [
     {
-      "title": "L'Appel de Paris laisse aux développeurs le pouvoir d'arrêter leurs IA - ActuIA",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3o0ZXdsTGN5THNvdkFCRnp6ZTJHVThyRTRTSHlwaEdSbUJfZzJTWXlVU3RsRW1OZVh4YS1HN3Q0WktaQ0o3M2Zvd2dZTjZtVExKc19yRTV3ZnB1aEE0MGVhbk5vQW5FTURMY01sWGRkSF95c2V0YjI4dE8td0ljRkt6Mk5BNzhTbVhoVUZnMTdKWHBPU2drM1BRODVkcU94ZGlVdA?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "L'Appel de Paris laisse aux développeurs le pouvoir d'arrêter leurs IA ActuIA"
+      "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients - ActuIA",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjUtM3BQbDhaamxUMXY2cjNnSGRINlNpTEpwYkloLUpFZzNCaG9OSlppd3RzZV9iWENmVVpsR0JUNldXUmZjMHNKeVJYRjBTbE5kTmFRc2x4NmJlcmJqWWRnMlhUYTE3VTZDZElhbzdPYmJZUE53ODhpSjFlS2pSbmNBWjVPblJ6VnZveVZOaTNLd3R5UWNmTHFPM29vaEpjdmxvcmN3RWtPbTZWbW45WldDRUdpZERz?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 17:16:14 GMT",
+      "description": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients ActuIA"
     },
     {
       "title": "IA et cybersécurité : combler l’écart entre risque et remédiation - Les Echos",
@@ -63,28 +82,22 @@
       "description": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente InformatiqueNews"
     },
     {
-      "title": "Dites oui au MCP, en toute sécurité : guide pour gouverner les agents de codage IA avec Evo ADS - Snyk",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAydEk3TnpwanA4ckJnby1iemp6SzdmOThkQTNFTnVDdE5CdWdmekJhWVl1Rkh0SkxTR0stVktsX29OSzhoaE1fOENLYWRsVWtXZ2dPcTFXWm4yZVloc19uZVA4VWJ4RFp2WTVZ?oc=5",
-      "pubDate": "Mon, 09 Nov 2026 17:56:01 GMT",
-      "description": "Dites oui au MCP, en toute sécurité : guide pour gouverner les agents de codage IA avec Evo ADS Snyk"
-    },
-    {
       "title": "Un kit tiers peut dérober les clés API des développeurs - Brief IA",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVThtNUtZc0drOFlqOVF3ZGpMZWJBdHk1TUVqOTB4cjVKa1AydEluMzNXQlRwUVNmR0QzNkZ1ejBTNTE4T0VGcFRUWUJCZllZZWZHVF9BNjBwbmwxM1lOV1hPd3pfaDRKRFFVdHpXVXdkdmxDSll4NERsZjVXTy0zbzVaMG5NeVFUdE0wNzlmZw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 17:04:54 GMT",
       "description": "Un kit tiers peut dérober les clés API des développeurs Brief IA"
     },
     {
-      "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 14:33:52 GMT",
-      "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
+      "title": "8 prédictions sur les menaces 2027 - Programmez!",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUtTekdpdXk0SFR2U2x6c0Q2MndNVVpTY0p3NXZtRThsZUN0anRHSFJhQVZIVjlzb0F1aXA3TDlZY2paSUNlOHNVbl9DZUZNMU1DY2RqRmtlbi1KT2tEdy1kRlc2UXlYeUVKbl8wajNGRFc5NG00STFpVW9USmdBWWtpOHM?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 06:01:01 GMT",
+      "description": "8 prédictions sur les menaces 2027 Programmez!"
     },
     {
-      "title": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano - Mon Carnet – de l'actualité numérique",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmlRUTFfZWpMamhaOTUzTDNSMVRIX3o4YUZFbG1EVDVaeFlhbWRZLUZ0QWU4bC1oeTlxODFTbm1LdXBkb2tycU50S1hXYlM1bkg0MWh0U1lsdWEzUkw3Q2lpbE1LdndfUGlmbnEzT05YQ25vQ3QyV0lCQnE2WlBCNmxTWlA5NnZORU51bnVvazVVWllnUXdFOXRSTDRDejlHOE5QQ184bUdvN01jeTNxbHFrOHJNNUkwNm5xdGxHLThpZThxQUE?oc=5",
-      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "description": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano Mon Carnet – de l'actualité numérique"
+      "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
     },
     {
       "title": "Amazon lance Ergo, un outil d’IA gratuit pour coder, et défie Anthropic, une entreprise dans laquelle il a investi - CoinDesk",
@@ -105,16 +118,16 @@
       "description": "AI est à la fois une cible et un outil pour l’acteur malveillant​​ ​ Recorded Future"
     },
     {
+      "title": "GPT‑6 Cyber : repousser les limites des agents de cybersécurité alignés - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tbXFJbjhEd2FFcVh3VHdOSVVOeXo0RTlNdmc3M0FQQnF3WUktR2Zqa1BhYVJReE9KYWs0TUJ4V0tZM0NsX1hQbkVfX3NlaFljbWJUclo1QXA4dS1yOUZtSkU1aVJEZw?oc=5",
+      "pubDate": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "description": "GPT‑6 Cyber : repousser les limites des agents de cybersécurité alignés OpenAI"
+    },
+    {
       "title": "La nouvelle avancée de Claude pourrait coûter des années de développement à Ethereum - BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzFxY2F1MkstZ3NyTnFrUUtXallNVldvOW5GdHZiZVFsS2tzREpBY1dESXY5S1dVNXhFZ0ExQi15dFMzcy0yYjRhQjEzX01fSjlyNWMtUHBhd3BONEg0M2M1LVlqbEtOdTMyR08xQ3ZSY1BXWEFmWHFtNHN4OW5Ma2JJbTlDRFZHMTJUcEVkc1F1QQ?oc=5",
       "pubDate": "Mon, 30 Nov 2026 16:15:00 GMT",
       "description": "La nouvelle avancée de Claude pourrait coûter des années de développement à Ethereum BeInCrypto"
-    },
-    {
-      "title": "La nouvelle avancée de Claude pourrait coûter des années de développement à Ethereum - Yahoo Finance France",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdzlFMG9JaWI1RHJYc3A4bElzbnhfRkpFRGMxRjBjczl2YWdDazRmT0xIOWNfRmhYRG53Z1VrbnRjbHRud0Y3VVVKdVJwOUtyS0M5Vk5IZmZQV3pKV2VOM1JsV2tjZzRyWkVSdWhsZk9hcW50ek9MZms0bWd5TFcyVlFUR1N1aXZDdGRFTzRtc1J3ZE1pMjNDYlphN0NPNUl2SVM5ZHpUYw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 16:15:47 GMT",
-      "description": "La nouvelle avancée de Claude pourrait coûter des années de développement à Ethereum Yahoo Finance France"
     },
     {
       "title": "Dangers de l’IA | Pour la suite de l’humanité - La Presse",
@@ -123,34 +136,40 @@
       "description": "Dangers de l’IA | Pour la suite de l’humanité La Presse"
     },
     {
-      "title": "L’Europe dort-elle pendant la révolution de l’IA ? 59 experts veulent un électrochoc - Mac4Ever",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ01SbUl4aG05a2lObktZMHJnUEJ3N0J3aDJ0NEp1OUp5c0loMGtjQmhNSzFBQUF6NS1pQWNBdVBxaEVGcWRTWFN2Tk9tUmwwTlgyTHd1TW5EZXRsbUhfcEhkS2ZXZUlKcTFqVWhjZ2NCdHEwOXNHV3pkcTdEeDhRX0EtUW9xY25ZQ0N6eThrU24xLUppOUt4YXpqanh2bF9QRzI3LVc2V19lUWVXUGE4NlhfYzhyMzZL?oc=5",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "L’Europe dort-elle pendant la révolution de l’IA ? 59 experts veulent un électrochoc Mac4Ever"
+      "title": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano - Mon Carnet – de l'actualité numérique",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmlRUTFfZWpMamhaOTUzTDNSMVRIX3o4YUZFbG1EVDVaeFlhbWRZLUZ0QWU4bC1oeTlxODFTbm1LdXBkb2tycU50S1hXYlM1bkg0MWh0U1lsdWEzUkw3Q2lpbE1LdndfUGlmbnEzT05YQ25vQ3QyV0lCQnE2WlBCNmxTWlA5NnZORU51bnVvazVVWllnUXdFOXRSTDRDejlHOE5QQ184bUdvN01jeTNxbHFrOHJNNUkwNm5xdGxHLThpZThxQUE?oc=5",
+      "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "description": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano Mon Carnet – de l'actualité numérique"
     },
     {
-      "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients - ActuIA",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjUtM3BQbDhaamxUMXY2cjNnSGRINlNpTEpwYkloLUpFZzNCaG9OSlppd3RzZV9iWENmVVpsR0JUNldXUmZjMHNKeVJYRjBTbE5kTmFRc2x4NmJlcmJqWWRnMlhUYTE3VTZDZElhbzdPYmJZUE53ODhpSjFlS2pSbmNBWjVPblJ6VnZveVZOaTNLd3R5UWNmTHFPM29vaEpjdmxvcmN3RWtPbTZWbW45WldDRUdpZERz?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 17:16:14 GMT",
-      "description": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients ActuIA"
+      "title": "Siri s’ouvre aux développeurs, sauf en Europe, et ça compte vite - Servicesmobiles.fr",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVk4SHNIUnh3T2J3T09Xb3p1bnZfS2lWQXBBRXZncU9nNjJTTWdKdnViUmZ4SFNGY09jSjhib2Y1bDhGNVBSQzhNcWJwVHhoM2thY3dGNWZEeTZBbG4xbDZNNXFpVGF1UllpeGI3Vnc0N05mWVYta2JHYXNWbTREb2hkY0o4aE1zT1RFWDlpalFGSzVoQkJ4UG1yU2EtbWRn?oc=5",
+      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "description": "Siri s’ouvre aux développeurs, sauf en Europe, et ça compte vite Servicesmobiles.fr"
     },
     {
-      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Investir Les Echos",
+      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Les Echos",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
       "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Investir Les Echos"
+      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Les Echos"
     },
     {
-      "title": "Gartner : l’IA rebat les cartes des talents… et fragilise la relève - ITforBusiness.fr",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVWFCbTJ3Y19veS1lNTRfOEJ1NDBpTGZfWlhKNDVNVkprUW51VWE5Q25VSHNMZTV6V0QxTU5vTzhYdFdTM2gyZ0E2dklZanQtNGs4RkZ2V1dVdS1mNk0zRXR4aERKSnA4MjNJTXBjeWpzZlJUeERHNUotSWE3WEE?oc=5",
-      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "description": "Gartner : l’IA rebat les cartes des talents… et fragilise la relève ITforBusiness.fr"
+      "title": "Éthique, confiance et régulation - ActuIA",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53WGpfYnBfRTlUd1lFdWlwM3EtUGNNcTNsZmg2TDVJdi1FdDNnY01DUGtaMkxDRVBQRTlJWHBTeVdvd2dUUkRPb0s1dmxNUnByU3JKNjlkVGdMYnd2aG5pNjJHaVZ6WlhDaFlNT2VvQVc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 06:45:18 GMT",
+      "description": "Éthique, confiance et régulation ActuIA"
     },
     {
-      "title": "Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNGQwNTJ2ZEI0UWw5aTdWd1RFVy1iLV9UeGlVemV2RkYtTmdQaHptY0pnWmZ0R3ZHbGtPek5LS1FYQmptZXhKV2VaUE5qSjdBZGpVdDE5S1dFbFFmOC1FWHdVVGFJOVJwRndhYQ?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 12:00:00 GMT",
-      "description": "Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam TradingView"
+      "title": "La désinformation dopée à l’IA a coûté 688 Md$ en 2025 : les entreprises sont peu - InformatiqueNews",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFBWZmhOTlRUc3VCeGxPbHkycFhQcVNYSXRRRjVzRjdpRVhYN19Cb056LXpJWGROMlFqRnVFVko2ZWxuc2dDcTFUeHBESzN1REExb054QW9uMEpNMGNtVXdtTHh0RnZJck14aHNrRmVLMUVSaGtTMFVsOXRsWW1mQWVISXI?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 06:30:00 GMT",
+      "description": "La désinformation dopée à l’IA a coûté 688 Md$ en 2025 : les entreprises sont peu InformatiqueNews"
+    },
+    {
+      "title": "Docker corrige une fuite possible de clés via les kits d'IA - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmZrRmx6ZS1FWXNwZ1ZYX19QemMxdDM5NElrMS1LWjFReGlHc1NTN1k2aFZOdUZjVDRUdHpFNVFscnJKWS1CMHZoUHFleFpBcjlGeTlXeUxMMUtEXzMzZXI4ZEZNcW5LSlRkZmNuRWZrblJKNVp4RUV2ck1abXd1ZVE2WE9aV3Y2SjI3LTNfa0dvanl6?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 18:19:02 GMT",
+      "description": "Docker corrige une fuite possible de clés via les kits d'IA Brief IA"
     }
   ]
 }
