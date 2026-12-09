@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2026-12-08T18:40:56.508476+00:00",
+  "updatedAt": "2026-12-09T21:15:12.844733+00:00",
   "themes": {
     "articles-theme1": [
-      {
-        "title": "Appel de Paris pour la sécurité de l'intelligence artificielle - La France au Royaume-Uni",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOanJrSXI5WEluMi1lRU1ESDQtRjgtdW1LblgyNHQ0Qkg2bUlvRTNLdlhyeWJWeGlTcmpYSGxCdjdOUXBlckFmZXd6WTFMZFRaT2FMM0pDUDNJam5ldzNTd3IxbTJWcmJvNGViQ05yeHNWd1VQT0kxbDMxYlR4V3J5azl3akxrelpzTThNTFF6Vnp4QjFxaUQxOGtR?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
-        "description": "Appel de Paris pour la sécurité de l'intelligence artificielle La France au Royaume-Uni"
-      },
       {
         "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité - Le Monde.fr",
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
@@ -19,6 +13,12 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjVfRVZOOGJ4T2JLQ0d3ZWw3Q2piSHRpSExySzNjYzV0ZmJwRXFadzJKWE5hQlQwb2tHOC1OZGlIdk03a1RNaDFWQjM3ZkVhSFkxQnk5elpEMDdBWC11dE5fQTdKZzVSa2h0b1o5VzN0bU9maWNpZjFEZzRNeW05Y0VaZUQ5Q25ZNjJkWkJ1RGZzNnFkMGNfOTZSSHR5aUVyeVZoZG9kbnp4OHRWRXgxZ0ZUdEZrRExUOEZYb0VR?oc=5",
         "pubDate": "Thu, 03 Dec 2026 14:19:01 GMT",
         "description": "L’Appel de Paris pour la sécurité de l’intelligence artificielle Le Club des Juristes"
+      },
+      {
+        "title": "Code généré par IA : accélérer sans perdre le contrôle face au changement d'échelle - JDN",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEFsdjM5WEJZdTF1eGotdkdhMFQyeDBlVnQybThOOHhmOXlqSWdJcW5NVWc3TjMyejBNT3hBM0t4eGtVb1FWdlQ2QWZxTDVmdjdGZTk2enJWU0xUTXRReDlmSWJjbUJ5emtralA4V0xWZVJPaklfRVk0dUtSX0xhQ2xsUUlnQ0k5Zzc4VEJfRTVOS19mQlY1Yk9BdHExRGFoRzN0QmN6UkttZmpnSjZPeUNzSHViNDl4ZXFmMTAxYWtoZkdvTVpQbTZ4MHhxQQ?oc=5",
+        "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "description": "Code généré par IA : accélérer sans perdre le contrôle face au changement d'échelle JDN"
       }
     ],
     "articles-theme2": [
@@ -29,16 +29,16 @@
         "description": "Jev : une IA plus rapide, moins chère… et plus sobre ? Pour la Science"
       },
       {
-        "title": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain - Archimag",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDRnM0pxcjd1Qkp4UmY1M3J3UjY4ZHpsS0hralo5dUN4UGNqbjd3NW9fQXIwQ2JRQVlGQXNDZUZhWUc4OXVmblplM3Z3YW5Jdk5mSGo3ZzRfaW1xQ2lVM2RMaGItUFBKd0RhakljTWxWekxUNFdOT25wMzZuT00xQkxaeHJBRzQ5Y2FLTFg5RHdycTJUN2VfTktULTlSck0?oc=5",
-        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-        "description": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain Archimag"
-      },
-      {
         "title": "Anthropic lance Claude Ship pour automatiser la revue et la validation du code - Le Monde Informatique",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3hDNlhST1Fua0c5NnRPQW1wUk9TeUlzOUp0WFplRGRqSVhZY3RteW5UR0lvaUEyR2JyZzRmbHZRb1JFTlhGd0M0aFlERHZpSkd5dDFGRXVrc3hLRGEzSV9mRkRiYXQxeG4tXzhYSXRKaG9taldaSUJpS21Dd2NvRG9TMnQ2VmNHUGo0WEt4aVRXcTFJdktqbDBSOU5qRjBNYzlDLVJvN01RXzFEZ3BweklnRUxJM3BoSmhtaDR6SnlzZw?oc=5",
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
         "description": "Anthropic lance Claude Ship pour automatiser la revue et la validation du code Le Monde Informatique"
+      },
+      {
+        "title": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain - Archimag",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDRnM0pxcjd1Qkp4UmY1M3J3UjY4ZHpsS0hralo5dUN4UGNqbjd3NW9fQXIwQ2JRQVlGQXNDZUZhWUc4OXVmblplM3Z3YW5Jdk5mSGo3ZzRfaW1xQ2lVM2RMaGItUFBKd0RhakljTWxWekxUNFdOT25wMzZuT00xQkxaeHJBRzQ5Y2FLTFg5RHdycTJUN2VfTktULTlSck0?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "description": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain Archimag"
       }
     ],
     "articles-theme3": [
@@ -64,22 +64,16 @@
   },
   "global": [
     {
+      "title": "Les développeurs de Bitcoin Core corrigent une vulnérabilité découverte avec l'IA - Cryptoast",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHNNbzhnWmlCT0FjLTBxazc1ald1QlExUGRkTmhabzlmXzF6WnNzYm96cnBWdDUwNDdOU3pMMU53WWdNNDJpUEd5aWh5TFZRYVhDYi1pYVRzdWNwNl9GNUQ3MjVZTzhoZkFTZEFGRlNORGNtRmNKQlBoTkp2NWhNTnhFTWl6SFNtT19jNjg0VUZWaGJR?oc=5",
+      "pubDate": "Mon, 23 Nov 2026 15:13:43 GMT",
+      "description": "Les développeurs de Bitcoin Core corrigent une vulnérabilité découverte avec l'IA Cryptoast"
+    },
+    {
       "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients - ActuIA",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjUtM3BQbDhaamxUMXY2cjNnSGRINlNpTEpwYkloLUpFZzNCaG9OSlppd3RzZV9iWENmVVpsR0JUNldXUmZjMHNKeVJYRjBTbE5kTmFRc2x4NmJlcmJqWWRnMlhUYTE3VTZDZElhbzdPYmJZUE53ODhpSjFlS2pSbmNBWjVPblJ6VnZveVZOaTNLd3R5UWNmTHFPM29vaEpjdmxvcmN3RWtPbTZWbW45WldDRUdpZERz?oc=5",
       "pubDate": "Tue, 01 Dec 2026 17:16:14 GMT",
       "description": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients ActuIA"
-    },
-    {
-      "title": "8 prédictions sur les menaces 2027 - Programmez!",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUtTekdpdXk0SFR2U2x6c0Q2MndNVVpTY0p3NXZtRThsZUN0anRHSFJhQVZIVjlzb0F1aXA3TDlZY2paSUNlOHNVbl9DZUZNMU1DY2RqRmtlbi1KT2tEdy1kRlc2UXlYeUVKbl8wajNGRFc5NG00STFpVW9USmdBWWtpOHM?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 06:01:01 GMT",
-      "description": "8 prédictions sur les menaces 2027 Programmez!"
-    },
-    {
-      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Les Echos"
     },
     {
       "title": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente - InformatiqueNews",
@@ -88,22 +82,34 @@
       "description": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente InformatiqueNews"
     },
     {
+      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Les Echos"
+    },
+    {
       "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
     },
     {
-      "title": "Dario Amodei appelle de nouveau à ralentir le développement de l’IA - Le Grand Continent",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDZIb3luTlJSbV9TcEV1YnRjZndIWW9DalNOa2t3d0VKdTJtOWRnY0RhREVER3UtbUxzRDdYZ1ZYTzd6UEkwd3A2RXMwTDZzU3hwc1V6T3pmbjR6OW84WmNrUkFoaEQ2dWt1UmI2SmE1U053RmZmNlVNdWJ3TS1sNVNZNDYxUVVqcEdoTjc2el9EVXljVTJqZGh1Vkd6UEg4MElWeWRsZVZMNXVJa2c?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "description": "Dario Amodei appelle de nouveau à ralentir le développement de l’IA Le Grand Continent"
+      "title": "8 prédictions sur les menaces 2027 - Programmez!",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUtTekdpdXk0SFR2U2x6c0Q2MndNVVpTY0p3NXZtRThsZUN0anRHSFJhQVZIVjlzb0F1aXA3TDlZY2paSUNlOHNVbl9DZUZNMU1DY2RqRmtlbi1KT2tEdy1kRlc2UXlYeUVKbl8wajNGRFc5NG00STFpVW9USmdBWWtpOHM?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 06:01:01 GMT",
+      "description": "8 prédictions sur les menaces 2027 Programmez!"
     },
     {
-      "title": "OpenAI et AWS renforcent leur partenariat à re:Invent - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZXlvY20ya0dTc045R1ZjazIxTHBrME1HSl9ZMy12ZXJfSkI5XzJ4UWk3NWc1WVRKM0tYOUZVVzZocTN0VzVXdngwcnVIRWUtYXdiUUFNdU5DMXNqblF1N0tKbExsMm8?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "description": "OpenAI et AWS renforcent leur partenariat à re:Invent OpenAI"
+      "title": "Plombier, électricien, ouvrier spécialisé : pourquoi l’IA risque aussi de menacer les métiers «refuges» - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX2x1Y0M4MDRYY3EwQnZoSDBfTEFWZ3FTaF9KaFVsUUpGSVoycGwyeWlyNHBwUkdfcmdwMVI0bGF6MDB3U1dtZkE4WFR3c2Q5OW5qMndDQlBEOVo5VmNGdnVRV3o5azBhLVZobDFlRmRsVjhuRXROVDVHZmlHSTBpMmE0RmNQeC1iSmxiQXdQd21qSHE0ODVtWW9mNjd4aC1YTlJTT19sZk9QZGt4MDZfM29mTHNqbjN5VVZYcG9SMmlOMkZJMlV0X1JPQzF0OF94WW9XRjJwV1JkSVJxSl9TMGhQd1JXZmRJWUpVcDZsZEl5Wjdoakc2R3Y5VERlUFJRUDNOVQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 06:30:03 GMT",
+      "description": "Plombier, électricien, ouvrier spécialisé : pourquoi l’IA risque aussi de menacer les métiers «refuges» Le Figaro"
+    },
+    {
+      "title": "Code généré par IA : Strider privilégie la validation en amont - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnAxMGh2bmtCT25DeUlCSmt3cXFyVWxvOEZkQnBrZjlxd3FrNGlzeTh1UUNuRDVKeFJYSE01dDZyaUM5N3hfQ3h3NHBZVGY5bVM3LUdRVV9ncm1TdmJTem9oZGpNMXUtS3lfQU5sTlkyRGUxZFI3dkxtS1B4R1pyVlZnWTY1VVJ0Q3VnMFpULXlxSEpOUFE?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 16:13:00 GMT",
+      "description": "Code généré par IA : Strider privilégie la validation en amont Brief IA"
     },
     {
       "title": "AI est à la fois une cible et un outil pour l’acteur malveillant​​ ​ - Recorded Future",
@@ -118,34 +124,10 @@
       "description": "Dangers de l’IA | Pour la suite de l’humanité La Presse"
     },
     {
-      "title": "Biotechnologie : L’IA accélère le passage de la découverte scientifique au développement Clinique - L'Agefi",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaElsUVZ2RjhvQjhwMDZBc0dwYmMyY2dSSmVLc1hGUkdlVEtla2E2S0Y0dmVWOUpsODhVOTN1Y29jei1NaDl4U3owMVU1ZHJRM1pJeGliYTZtajhxdk9SS0sxUDVGUVVOdS1SMVZYc2I0Mi1icTdUazBSSGFvQk11YTZ0SFV6TFM2LUNHTzJoMEtwdzJYS0lzaGlCaUNIODV0YkVlS25kb3hMa0RGb2xSMi1UZEszZU1BSERF?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 15:16:49 GMT",
-      "description": "Biotechnologie : L’IA accélère le passage de la découverte scientifique au développement Clinique L'Agefi"
-    },
-    {
-      "title": "Anthropic a ralenti le rythme de développement de son nouveau modèle d'IA, selon son patron - Le Figaro",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmtId3Q3QUhxbkViYlJaXzVKNWtaZ3AxTlB3cTQwRXRfQ3ZhWW1pcHdsd3VpU2pIWjFvaVRwNW5GcHFMaC1pWEJldk9yeWlNR3Y2TVg3ZFV0Z0VucXRfR1VaaldXZ1Vaai1VYkVlUUVPSXF4bWVxc0lfWWRtR2tpMWxfMG91QjZKenExN0VfVTd6YUFLbko3NjQzM1N5ZTIyTFoxVkFycmJNNUFBalJPQWVKendETk1mQzVjd2psMXpZNGhiODI3cnhzTDd2aTM2M1ZUQVRjdXFXWEk?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 16:43:09 GMT",
-      "description": "Anthropic a ralenti le rythme de développement de son nouveau modèle d'IA, selon son patron Le Figaro"
-    },
-    {
-      "title": "IA : le recrutement face au risque de tarir l'expertise - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGphM3hoN2RhOHNua2lpcEMwdGotMlZJM3VMb2xreTcwMjhzMWxJdkRmSWEweXc2N0NkUUxzTTBWUW9oUE9DRVUwN0RCM3FxNGplaExoSm1UNGJHWU5xd01WRXlEQzJ5ZGJxWHNYcjUzbzc4Ulk4RzNuUDN3OEotWGVDelBGUUt4aF9fdQ?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "description": "IA : le recrutement face au risque de tarir l'expertise Brief IA"
-    },
-    {
       "title": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano - Mon Carnet – de l'actualité numérique",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmlRUTFfZWpMamhaOTUzTDNSMVRIX3o4YUZFbG1EVDVaeFlhbWRZLUZ0QWU4bC1oeTlxODFTbm1LdXBkb2tycU50S1hXYlM1bkg0MWh0U1lsdWEzUkw3Q2lpbE1LdndfUGlmbnEzT05YQ25vQ3QyV0lCQnE2WlBCNmxTWlA5NnZORU51bnVvazVVWllnUXdFOXRSTDRDejlHOE5QQ184bUdvN01jeTNxbHFrOHJNNUkwNm5xdGxHLThpZThxQUE?oc=5",
       "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
       "description": "The Hinton Lectures : « Un risque élevé que l’IA prenne le contrôle d’ici trois ans » – Paul Christiano Mon Carnet – de l'actualité numérique"
-    },
-    {
-      "title": "Siri s’ouvre aux développeurs, sauf en Europe, et ça compte vite - Servicesmobiles.fr",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVk4SHNIUnh3T2J3T09Xb3p1bnZfS2lWQXBBRXZncU9nNjJTTWdKdnViUmZ4SFNGY09jSjhib2Y1bDhGNVBSQzhNcWJwVHhoM2thY3dGNWZEeTZBbG4xbDZNNXFpVGF1UllpeGI3Vnc0N05mWVYta2JHYXNWbTREb2hkY0o4aE1zT1RFWDlpalFGSzVoQkJ4UG1yU2EtbWRn?oc=5",
-      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "description": "Siri s’ouvre aux développeurs, sauf en Europe, et ça compte vite Servicesmobiles.fr"
     },
     {
       "title": "Bitcoin a connu trois grandes mises à niveau, SHRINCS peut-il gérer le risque quantique en 2028 ? - BeInCrypto",
@@ -154,9 +136,15 @@
       "description": "Bitcoin a connu trois grandes mises à niveau, SHRINCS peut-il gérer le risque quantique en 2028 ? BeInCrypto"
     },
     {
+      "title": "Bitcoin : ce développeur spécialisé dans la résistance quantique se met à vendre ses BTC - Cryptoast",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVF94T3kyMzFKTVNFZDR1QnlnUHJqX3QtY3N0NTFUdWxVdF9teXlRWTJ1b0dsUDJ4WHZYci1TdVBwYUZqY3ozYllrT3pmc0NTYUs3OWxNOW1TUjJrNXZHSGtCeG1QRlp0OEhsRnptWmpRcm9CRXhWMm9rbkhXeFFsY29XUmFueXF5bTlhdW5lUmp6NVZFTWc?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 11:02:58 GMT",
+      "description": "Bitcoin : ce développeur spécialisé dans la résistance quantique se met à vendre ses BTC Cryptoast"
+    },
+    {
       "title": "Éthique, confiance et régulation - ActuIA",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53WGpfYnBfRTlUd1lFdWlwM3EtUGNNcTNsZmg2TDVJdi1FdDNnY01DUGtaMkxDRVBQRTlJWHBTeVdvd2dUUkRPb0s1dmxNUnByU3JKNjlkVGdMYnd2aG5pNjJHaVZ6WlhDaFlNT2VvQVc?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 07:12:43 GMT",
+      "pubDate": "Wed, 09 Dec 2026 12:17:26 GMT",
       "description": "Éthique, confiance et régulation ActuIA"
     },
     {
@@ -170,6 +158,18 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZRDM1WXllYkRZeFM3SHJlaHZfRGJ4Yl81MkxfandoX1k5VU1MdTZPcjI2UHpIMFhFRGxxZU15RGlFemJ0ZzVLZGwyZTkxQk9oRUZzanliOFhZRWF1RXAySG9pdXVxZG5xbW1rZ2xORnh3UXJpNU04bWhEaUV6UQ?oc=5",
       "pubDate": "Tue, 08 Dec 2026 16:30:00 GMT",
       "description": "Pour le patron d’ADP, l’IA est une danseuse que personne n’a invitée mais qui danse déjà InformatiqueNews"
+    },
+    {
+      "title": "Anthropic a ralenti le rythme de développement de son nouveau modèle d'IA, selon son patron - Le Figaro",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmtId3Q3QUhxbkViYlJaXzVKNWtaZ3AxTlB3cTQwRXRfQ3ZhWW1pcHdsd3VpU2pIWjFvaVRwNW5GcHFMaC1pWEJldk9yeWlNR3Y2TVg3ZFV0Z0VucXRfR1VaaldXZ1Vaai1VYkVlUUVPSXF4bWVxc0lfWWRtR2tpMWxfMG91QjZKenExN0VfVTd6YUFLbko3NjQzM1N5ZTIyTFoxVkFycmJNNUFBalJPQWVKendETk1mQzVjd2psMXpZNGhiODI3cnhzTDd2aTM2M1ZUQVRjdXFXWEk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 16:43:09 GMT",
+      "description": "Anthropic a ralenti le rythme de développement de son nouveau modèle d'IA, selon son patron Le Figaro"
+    },
+    {
+      "title": "IA : le recrutement face au risque de tarir l'expertise - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGphM3hoN2RhOHNua2lpcEMwdGotMlZJM3VMb2xreTcwMjhzMWxJdkRmSWEweXc2N0NkUUxzTTBWUW9oUE9DRVUwN0RCM3FxNGplaExoSm1UNGJHWU5xd01WRXlEQzJ5ZGJxWHNYcjUzbzc4Ulk4RzNuUDN3OEotWGVDelBGUUt4aF9fdQ?oc=5",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "description": "IA : le recrutement face au risque de tarir l'expertise Brief IA"
     }
   ]
 }
