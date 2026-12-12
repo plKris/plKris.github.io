@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:40:17.712342+00:00",
+  "updatedAt": "2026-12-12T22:22:32.696392+00:00",
   "themes": {
     "articles-theme1": [
       {
@@ -29,16 +29,16 @@
         "description": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle Solutions-Numeriques"
       },
       {
+        "title": "La ligne de commande Genie Code est maintenant disponible : un agent de codage local pour les données et l'IA - Databricks",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2wzR1g3a09YOW1KV3c3Y19iY01mTlcyUjJmYlBOWDhzNFd2ZThpNDJEUkdxOWp3MnhjR3pmS2ZjU2h3clZ4QjljVWVIM0RjTXVTMXBJZlJXNVEyQWVCazVnT1pSOF9YcTBRWEZjS1BsU3FZRU5qb0M1emZ1V01KblNzLW9RZERIQUItREZENmI5c3BBYVNCNkRWV3V6aFdLM3c?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "description": "La ligne de commande Genie Code est maintenant disponible : un agent de codage local pour les données et l'IA Databricks"
+      },
+      {
         "title": "Proton lance Lumo Code, un agent IA de programmation open source axé sur la confidentialité des données - KarloBag.eu",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2pVNXI0NFQwb01xb0ZpRjh2M3JWaU41WFFfampfZDQ1bHNqRGd3ZXpjWGVVaEwtTHRXdkd2WC1kVll4UXB0QzZXTGtLSkd3X1VtWmtIZE1tWlhnZmRpck13bl9MVmRONExSVl9KSU9xLUdTLVNLcEFIQXczTHMwVmdOcUg3Rm14R28ySG51bWpubmU4azJzQk83YWc4S25PeURtNHZ1a29kVVRncktXdWxCQXNlN21DWFdJcDV0dw?oc=5",
         "pubDate": "Fri, 11 Dec 2026 12:12:34 GMT",
         "description": "Proton lance Lumo Code, un agent IA de programmation open source axé sur la confidentialité des données KarloBag.eu"
-      },
-      {
-        "title": "1Password victime d’une intrusion par le compte GitHub d’un employé, code et données de clients copiés - it social",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUXp2SFVQa3U2a01CYWttQ213dFJMRUJQQktRSGVLSmZqTklONUFxcEI1R3NlbXlxdEwxZ0Y0V3hJbWM1eEdNRVJyZjVMTWdPOGhaVXJJN3hoel9hTWVEU0xsdlEtSTJVaGtUaEYwbjdfQ1pmNW1WRXh0Qk14QWg4emh6bW9JQ0RRMVBuZ3U2QlAwZWtWT2pZMXc0ZGt3MzFCRG8ycGloUl9xaW1vSVlscmVyWHZjMmU1dzJtR3NmdEpIcnY5M28xRUNkeHBld1pzZ0hVcEZ0NjROUGZ0eTV4OGo5bkplQlVDMEV5OC1jdUJYeDVQbFc2clFVSFNMMzJDbkctV2pR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 08:25:07 GMT",
-        "description": "1Password victime d’une intrusion par le compte GitHub d’un employé, code et données de clients copiés it social"
       }
     ],
     "articles-theme3": [
@@ -49,16 +49,16 @@
         "description": "Comment l'IA bouleverse les métiers du développement logiciel Les Echos"
       },
       {
-        "title": "Se former aux métiers du numérique avec Paris Code - Ville de Paris",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWljUjZUZW9PN05fS2VGSzk2SVFSVmlsalFTNFFKOU9wdEpXLTVvUmdLMUczV2dvd2R5dVh5SjBmV0hfcTJhQy1yTGlHSDRHS0kzZ1htMS1CYXdpMGNkNXFSa3FfLTFrV0RFVEZjU19oLWRnVXBfMTNKMHl4c09Eakt5bjVkNkl4?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "description": "Se former aux métiers du numérique avec Paris Code Ville de Paris"
-      },
-      {
         "title": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle - Ouest-France",
         "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQRzFwSGVDT2NfSExvdm4tUFZfMFE1aEk3LUxad094Z2JhUVBwZkFJRUlXWURMWVRTczlpY0NkWVF6dDR5U2JyQk1vWmZwRzY5ellwUWlnMUplMHlrdkk2TkhmeTJBanRMU0hOWG9CbnIzRTVLOHlhNjJudks4N2lpVHM3WXB1bzRhcklpaVBiNmdUSmlZb3d4MjYtLTY5TDR6bnhybW55UElnanhMOTQ3YXI2bzhIYlpvSUYtOWhERE9QQ244UGtBS3V3dzc1R1c2VllBVlZ5V1ZkOFhESmFmSlJ2Y1gxUFJDZmdkdXZla0d0RGI3UDIybmZPMExJNENTaWRZVzRkbEpiMTh4LVhtRHR6X0FpRjMzc3FOQkRRak9VYXFfdkYxMVdEVGdOcklaXzF2clRRbTZrSzVtYXFBNHZ0dXRHTVZYekE?oc=5",
         "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
         "description": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle Ouest-France"
+      },
+      {
+        "title": "Se former aux métiers du numérique avec Paris Code - Ville de Paris",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWljUjZUZW9PN05fS2VGSzk2SVFSVmlsalFTNFFKOU9wdEpXLTVvUmdLMUczV2dvd2R5dVh5SjBmV0hfcTJhQy1yTGlHSDRHS0kzZ1htMS1CYXdpMGNkNXFSa3FfLTFrV0RFVEZjU19oLWRnVXBfMTNKMHl4c09Eakt5bjVkNkl4?oc=5",
+        "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "description": "Se former aux métiers du numérique avec Paris Code Ville de Paris"
       }
     ]
   },
@@ -82,22 +82,28 @@
       "description": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients ActuIA"
     },
     {
-      "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - IT Social",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTHVISnVJa0ZsMTFKNzFkc3FRZTJsbV9LSDR5Ui0zOHZuS1RPODkteU84aTZRalZPRExIaVE5bE1DcmJvU0U1ZEZ6Y0hJZ0xtMGJmaU1RWlNoNkRidU5TNDJBTjVXc3FOSmg4aUZqZE5xRFl4MEhNUGNuN0REd1BvYXRXeWpqNXJHN1d6WjZKLVNSOGdnNVdfdkVVenRBb0lEbGRzVGVtZjljMi14b2hScFBGVUhGcVNIM3QtSkp5bnRnRXUwVzVsLVZSMjRkb2xlUTFWUDg1aHAzdnd1OFE?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
-    },
-    {
       "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
       "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
     },
     {
-      "title": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeHUtdF9ieUhOR3I1ZW9ocmVkWExYN1E2cUlEX2hjZ2xnWVFHWmVXb0l3MmRNS0pJZ3h0dklxamNNMnh4WlRXRnZENVpjc01vOFZESDZ4Y0szMFhOVHVBOGVYVG5qbHVOLVljWndYS2FpS29JdjI3MEdhMDcyeFJaODhrYWNRMVZha1kyemhKZ3JiWXRDRERkbGZxaEFGYkcxLUE5MVVZckFpa3dkNS1NT0RhXzdqb2Z2VThpeXVNVmQ3aXc3dzZ5dVI1NlNTZHhJWWZMbTVjNzhiOXJsR3hONE13V2lSdDg?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "description": "Moins de postes pour les jeunes : comment l'IA transforme déjà le marché de l'emploi Les Echos"
+      "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - IT Social",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTHVISnVJa0ZsMTFKNzFkc3FRZTJsbV9LSDR5Ui0zOHZuS1RPODkteU84aTZRalZPRExIaVE5bE1DcmJvU0U1ZEZ6Y0hJZ0xtMGJmaU1RWlNoNkRidU5TNDJBTjVXc3FOSmg4aUZqZE5xRFl4MEhNUGNuN0REd1BvYXRXeWpqNXJHN1d6WjZKLVNSOGdnNVdfdkVVenRBb0lEbGRzVGVtZjljMi14b2hScFBGVUhGcVNIM3QtSkp5bnRnRXUwVzVsLVZSMjRkb2xlUTFWUDg1aHAzdnd1OFE?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
+    },
+    {
+      "title": "Proton lance son propre agent IA de développement logiciel - ICTjournal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaS1vUi1XcW9Dd2MwVWxSYlFTRW1GVzFlaFJLc1dyUVV1Y3pPMG96YUJjRzg1N05QZ3Uzc2lLdUlqdC1aSVVDWXk2NmVocS04LXZXbEcxTURRUXc0UVdfcjVOdm9aX2lSbTFYU240RHczU2diVmlwdEQ4Y2lhWS1ncnZreF8xMGVEaWlnc1NfX1cyUVhIWFhEN2lGSEpYWEE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:18:23 GMT",
+      "description": "Proton lance son propre agent IA de développement logiciel ICTjournal"
+    },
+    {
+      "title": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. - Quartz en Français",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWYyMG1rajlMamdHLU1CbllsekRkbHNLLTN0Y0d6X3F1cngwTWJfTVBmZDlkVGJKTTJPTFlDcXdkUW9fUVEySDhjNEp3WDF0RThxenoyU1JNSjhiMzdUUS1paW1FeHFGY3A5OWUzM3R3R1BPQzR5MVBFek9CVVVIVVlMcw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:15:27 GMT",
+      "description": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. Quartz en Français"
     },
     {
       "title": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente - InformatiqueNews",
@@ -112,22 +118,16 @@
       "description": "8 prédictions sur les menaces 2027 Programmez!"
     },
     {
-      "title": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. - Quartz en Français",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWYyMG1rajlMamdHLU1CbllsekRkbHNLLTN0Y0d6X3F1cngwTWJfTVBmZDlkVGJKTTJPTFlDcXdkUW9fUVEySDhjNEp3WDF0RThxenoyU1JNSjhiMzdUUS1paW1FeHFGY3A5OWUzM3R3R1BPQzR5MVBFek9CVVVIVVlMcw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 13:15:27 GMT",
-      "description": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. Quartz en Français"
+      "title": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVFlDbUZ6RFpaV1hUdVIzd0w5NEtOSWUxQnMta3pLaGF5Mmt6MGg4TTJmaE5LSlZJVnduSDZ2U29LN2phdDlaWkduR1NxOVpYMHhZQzFRNXJqTWJQNGdXb013Y1JBVDVTX1JFUnVRbnJZN1hQb0pYV1BqVG5TYjRpLTlhN3U0YVBwTWJCam1NaWw4NWIxUlVkcjhXZHd3MkNFcmh6WHdaZ09DNEh1d3FicFYyOXYxeUJyTUlTbWl5d2VvcnNEQmV1eHYxX2RqYnpTdVFFS1NxaU1KaVJKMVNvcEtpNjdrQUw4c3J3Q0Q5V3pvZmYtZ1RvTzgybDRMZw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "description": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? Les Echos"
     },
     {
-      "title": "Proton lance son propre agent IA de développement logiciel - ICTjournal",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaS1vUi1XcW9Dd2MwVWxSYlFTRW1GVzFlaFJLc1dyUVV1Y3pPMG96YUJjRzg1N05QZ3Uzc2lLdUlqdC1aSVVDWXk2NmVocS04LXZXbEcxTURRUXc0UVdfcjVOdm9aX2lSbTFYU240RHczU2diVmlwdEQ4Y2lhWS1ncnZreF8xMGVEaWlnc1NfX1cyUVhIWFhEN2lGSEpYWEE?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 11:18:23 GMT",
-      "description": "Proton lance son propre agent IA de développement logiciel ICTjournal"
-    },
-    {
-      "title": "Code généré par IA : Strider privilégie la validation en amont - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnAxMGh2bmtCT25DeUlCSmt3cXFyVWxvOEZkQnBrZjlxd3FrNGlzeTh1UUNuRDVKeFJYSE01dDZyaUM5N3hfQ3h3NHBZVGY5bVM3LUdRVV9ncm1TdmJTem9oZGpNMXUtS3lfQU5sTlkyRGUxZFI3dkxtS1B4R1pyVlZnWTY1VVJ0Q3VnMFpULXlxSEpOUFE?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 16:13:00 GMT",
-      "description": "Code généré par IA : Strider privilégie la validation en amont Brief IA"
+      "title": "OpenAI et Moonshot s’allient pour intervenir plus tôt et prévenir les préjudices liés à la violence - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vUDJNNFBOUk10TVNYenpjYVZnLV94Nk5UeEdrd0hMQmN6b3JjWnFkaWhOZXhMMm9yN0Nra3JyWnBLVXd0b21CcnhJS0JYd0ZiQTRwYUlwMjBLMmFxX2t4NEZ5dTY2ZWlkcVVHTFNXeXJpSW8?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "description": "OpenAI et Moonshot s’allient pour intervenir plus tôt et prévenir les préjudices liés à la violence OpenAI"
     },
     {
       "title": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di - Boursorama",
@@ -136,16 +136,16 @@
       "description": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di Boursorama"
     },
     {
-      "title": "Dangers de l’IA | Pour la suite de l’humanité - La Presse",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmREc0dnU25KeUI5U0VDRV9WZklFUUxjWElOdTNvQmNEY2Y5bDFkRjVURnRzMzlTZlA1SHN4Sm43UncxbUhMVlpfeFlpMy05bXA1MWEwRmVRZTB4Zi0yaUQyejhHUnpCcHVUbjlVVWpKTE1GNW54c0M2c204QlB4ZmliZzFkcEtWdXk2N2NabW9vZTZUSmZCLUFtZTlTX0QwVllFaGdFNkZpc01Mbmc?oc=5",
-      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "description": "Dangers de l’IA | Pour la suite de l’humanité La Presse"
-    },
-    {
-      "title": "Anthropic relève son évaluation des risques catastrophiques liés à l’IA, son directeur général critique les dirigeants technologiques - Zonebourse Suisse",
+      "title": "Anthropic relève son évaluation des risques catastrophiques liés à l’IA, son directeur général critique les dirigeants de la tech - Zonebourse Suisse",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLWFGSFdsS25ZWFJGeDZqQXF0UnhsbENYTmtXSllrUzZWY2o0Q1huc01falZURlZaTDZjQXpVQ3pGZENNLXhPa0tyVTJNOFR5ZHJGOVZ4dUZibWkwaFdfNXo0bWYxMnlONGMyZ0Iya0t4MkEwMmZ4N2l2czJIYVdTY1k0YlNCODJIbDRkQ0RpdUxrM0FoWExJalFMYTJFMmZKSk5KY3NHV05LYlBPQW5tdnlLZ1NQVG1UV1lqbFppMzdEc0p6MTFEdWZYaUZreGVJRDNCTTFhalh6bzZmTnVyU09fYm9MTnMyamZwQg?oc=5",
       "pubDate": "Fri, 11 Dec 2026 01:08:12 GMT",
-      "description": "Anthropic relève son évaluation des risques catastrophiques liés à l’IA, son directeur général critique les dirigeants technologiques Zonebourse Suisse"
+      "description": "Anthropic relève son évaluation des risques catastrophiques liés à l’IA, son directeur général critique les dirigeants de la tech Zonebourse Suisse"
+    },
+    {
+      "title": "L'AISI britannique publie trois projets de lignes directrices pour encadrer le développement des IA les plus puissantes - lefilia.fr",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdHJEdUJ1Zm05YXE1eFRScHBUTXNSSVRBODQybDdVQl9DNExDNWMyZExDQVV0Ry1pa2I3SEU3Xzdpb1k5RHdWTkd5c1NRbjdIQmsyZE5LOVpLaGZQWHNabzNvWjZOWHRoblBDWTd3aWR4X0lBa09iYzBkclVyREI3amw4eGdwb3owU0R1SGxXbllfZXd2ZEg5bWh6MHFHanQ0cHVINk9Wb2w1dGZWT1ZFZDA0bFZHdTYxNzZpU1pEVmlwa1pPQW5BRUpqWk5mb2NYM3V3RURDaldMRFlkWENncTdKcFVUbmROSnk5Tnh2dw?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 17:25:49 GMT",
+      "description": "L'AISI britannique publie trois projets de lignes directrices pour encadrer le développement des IA les plus puissantes lefilia.fr"
     },
     {
       "title": "Startup sans Ops : le vrai risque n'est pas de ne pas avoir de DevOps, c'est d'en avoir un seul - JDN",
@@ -154,22 +154,22 @@
       "description": "Startup sans Ops : le vrai risque n'est pas de ne pas avoir de DevOps, c'est d'en avoir un seul JDN"
     },
     {
-      "title": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? - Les Echos",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVFlDbUZ6RFpaV1hUdVIzd0w5NEtOSWUxQnMta3pLaGF5Mmt6MGg4TTJmaE5LSlZJVnduSDZ2U29LN2phdDlaWkduR1NxOVpYMHhZQzFRNXJqTWJQNGdXb013Y1JBVDVTX1JFUnVRbnJZN1hQb0pYV1BqVG5TYjRpLTlhN3U0YVBwTWJCam1NaWw4NWIxUlVkcjhXZHd3MkNFcmh6WHdaZ09DNEh1d3FicFYyOXYxeUJyTUlTbWl5d2VvcnNEQmV1eHYxX2RqYnpTdVFFS1NxaU1KaVJKMVNvcEtpNjdrQUw4c3J3Q0Q5V3pvZmYtZ1RvTzgybDRMZw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "description": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? Les Echos"
+      "title": "Le dépôt d’ETF Bitcoin de BlackRock signale un risque quantique non mentionné par son directeur financier - Yahoo Finance France",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajg1eXVrYWYyOHZaaEhoSU1RVm1CY28ycVRnLVVzRTNUVjBtaDhLWkF6elNRa2hoTzhuVUI4TGpFUXg4cTlFa1NjUFFHWVE3aGdPS0s1b09OMmx1SVRUTUtCLWp6d1ljZ2VYQWFwNjV5NDcxREZMdXA1WWRxYWJtdzgybFM3QXlLek9tV0JPeGZYQzJqN245aVFB?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 21:10:00 GMT",
+      "description": "Le dépôt d’ETF Bitcoin de BlackRock signale un risque quantique non mentionné par son directeur financier Yahoo Finance France"
     },
     {
-      "title": "IA : le recrutement face au risque de tarir l'expertise - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGphM3hoN2RhOHNua2lpcEMwdGotMlZJM3VMb2xreTcwMjhzMWxJdkRmSWEweXc2N0NkUUxzTTBWUW9oUE9DRVUwN0RCM3FxNGplaExoSm1UNGJHWU5xd01WRXlEQzJ5ZGJxWHNYcjUzbzc4Ulk4RzNuUDN3OEotWGVDelBGUUt4aF9fdQ?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "description": "IA : le recrutement face au risque de tarir l'expertise Brief IA"
+      "title": "Anthropic IPO Buy wait or avoid Seven questions investors should ask - Saxo",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQzNaVnlGMGptSkdlN0d5ZFFMdmZER0JjQkM0cVRYUWNsdkI4QmVqYTlFYWt0V0syR3FKbXBNN3k5cFM1M3lGMWVDeTVaVjVHbk5oRVVXUEtfVlFjMTlJelFBdWN4NDhwQkstcnE4cHRyQjZyNll6NThicFVQQjJHdnN4ZUhqaDJ5cV9kNUU1MktzOE1KcW9ldElROXRaUEtBcGJOaXNrZ016TG1tTGdRdkdHdE94bFhBSUlpTjAxMl9zbzFTd1RHUG84cw?oc=5",
+      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "description": "Anthropic IPO Buy wait or avoid Seven questions investors should ask Saxo"
     },
     {
-      "title": "Failles : Google ramène le délai de divulgation à 30 jours en 2028 - Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR1hadTZxREo4R1JCTVc1dEl1QnctUHo4NnpqdjRLaE4zMU9MY0RXclVKTmY4WnJvM1kxYjNNdlNGSFp5aDhOUjNqWF9abjl6SWlCNmM5eG5YOUhzWHo4akFtV2xVMTNxLUtaY1RDWnhBWVpSeEFFYmdPQ3dZWUlpU21GZXk1MkJqdzlKdzBEMENzT0ZQcGg5WnlUbw?oc=5",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "Failles : Google ramène le délai de divulgation à 30 jours en 2028 Brief IA"
+      "title": "Le chef du MI6 avertit que l’IA risque de dépasser le contrôle humain - Investing.com France",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHJzTlhSelZtRXBqMk5DZjZpQ3NRTjN3RG8tcXpTeUdVUEp6NGdrOGlnbWhwdzJFckotTUo5cEVfd3o3MUVBa3c5Z2NvTkQxVE5SNnlrak1ZQmluTjNoME9tRVplWDI1ZlpFZDFneDZ3d2JqZ2EtdjFscmlTOGVVNE02SFVsV2N5TngzdEVKV0ZBY25RNnRfOWJTaGtaMmlCNEkzanVEUTFGVzQzZGg2dXU5RkZuLTFGOGNN?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 18:09:00 GMT",
+      "description": "Le chef du MI6 avertit que l’IA risque de dépasser le contrôle humain Investing.com France"
     }
   ]
 }
