@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:22:32.696392+00:00",
+  "updatedAt": "2026-12-13T21:51:25.908449+00:00",
   "themes": {
     "articles-theme1": [
       {
@@ -82,22 +82,10 @@
       "description": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients ActuIA"
     },
     {
-      "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
-    },
-    {
       "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - IT Social",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTHVISnVJa0ZsMTFKNzFkc3FRZTJsbV9LSDR5Ui0zOHZuS1RPODkteU84aTZRalZPRExIaVE5bE1DcmJvU0U1ZEZ6Y0hJZ0xtMGJmaU1RWlNoNkRidU5TNDJBTjVXc3FOSmg4aUZqZE5xRFl4MEhNUGNuN0REd1BvYXRXeWpqNXJHN1d6WjZKLVNSOGdnNVdfdkVVenRBb0lEbGRzVGVtZjljMi14b2hScFBGVUhGcVNIM3QtSkp5bnRnRXUwVzVsLVZSMjRkb2xlUTFWUDg1aHAzdnd1OFE?oc=5",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
-    },
-    {
-      "title": "Proton lance son propre agent IA de développement logiciel - ICTjournal",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaS1vUi1XcW9Dd2MwVWxSYlFTRW1GVzFlaFJLc1dyUVV1Y3pPMG96YUJjRzg1N05QZ3Uzc2lLdUlqdC1aSVVDWXk2NmVocS04LXZXbEcxTURRUXc0UVdfcjVOdm9aX2lSbTFYU240RHczU2diVmlwdEQ4Y2lhWS1ncnZreF8xMGVEaWlnc1NfX1cyUVhIWFhEN2lGSEpYWEE?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 11:18:23 GMT",
-      "description": "Proton lance son propre agent IA de développement logiciel ICTjournal"
     },
     {
       "title": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. - Quartz en Français",
@@ -106,16 +94,16 @@
       "description": "Anthropic élève le risque de recherche en IA à \"incertain\" et retarde l'entraînement du prochain modèle. Quartz en Français"
     },
     {
-      "title": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente - InformatiqueNews",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjQxSjhrUy1YSzd1b1VQRmJWVUdzTXJyXzRycmJkSFRpRnV2QTd3V0dHTVl1NXpFMk83MXpRN0JybWpQSFY2VnlIWFp1NnVCa05RMnFhN29IeUM5ZFl0Y21pa0ZEUEk5Qy1TZ1UxWHp3V1czYXR6SzF6MDNhUWhLUjZjSHloanNmRUJrYjJR?oc=5",
-      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "description": "Données d’entraînement : le risque juridique peut retomber sur l’entreprise cliente InformatiqueNews"
+      "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
     },
     {
-      "title": "8 prédictions sur les menaces 2027 - Programmez!",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUtTekdpdXk0SFR2U2x6c0Q2MndNVVpTY0p3NXZtRThsZUN0anRHSFJhQVZIVjlzb0F1aXA3TDlZY2paSUNlOHNVbl9DZUZNMU1DY2RqRmtlbi1KT2tEdy1kRlc2UXlYeUVKbl8wajNGRFc5NG00STFpVW9USmdBWWtpOHM?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 06:01:01 GMT",
-      "description": "8 prédictions sur les menaces 2027 Programmez!"
+      "title": "Proton lance son propre agent IA de développement logiciel - ICTjournal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaS1vUi1XcW9Dd2MwVWxSYlFTRW1GVzFlaFJLc1dyUVV1Y3pPMG96YUJjRzg1N05QZ3Uzc2lLdUlqdC1aSVVDWXk2NmVocS04LXZXbEcxTURRUXc0UVdfcjVOdm9aX2lSbTFYU240RHczU2diVmlwdEQ4Y2lhWS1ncnZreF8xMGVEaWlnc1NfX1cyUVhIWFhEN2lGSEpYWEE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:18:23 GMT",
+      "description": "Proton lance son propre agent IA de développement logiciel ICTjournal"
     },
     {
       "title": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? - Les Echos",
@@ -124,16 +112,22 @@
       "description": "« Tout passerait en black-out total » : derrière la fausse alerte d'Elon Musk sur le chiffrement RSA, une vraie menace cyber ? Les Echos"
     },
     {
-      "title": "OpenAI et Moonshot s’allient pour intervenir plus tôt et prévenir les préjudices liés à la violence - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vUDJNNFBOUk10TVNYenpjYVZnLV94Nk5UeEdrd0hMQmN6b3JjWnFkaWhOZXhMMm9yN0Nra3JyWnBLVXd0b21CcnhJS0JYd0ZiQTRwYUlwMjBLMmFxX2t4NEZ5dTY2ZWlkcVVHTFNXeXJpSW8?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "description": "OpenAI et Moonshot s’allient pour intervenir plus tôt et prévenir les préjudices liés à la violence OpenAI"
+      "title": "8 prédictions sur les menaces 2027 - Programmez!",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUtTekdpdXk0SFR2U2x6c0Q2MndNVVpTY0p3NXZtRThsZUN0anRHSFJhQVZIVjlzb0F1aXA3TDlZY2paSUNlOHNVbl9DZUZNMU1DY2RqRmtlbi1KT2tEdy1kRlc2UXlYeUVKbl8wajNGRFc5NG00STFpVW9USmdBWWtpOHM?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 06:01:01 GMT",
+      "description": "8 prédictions sur les menaces 2027 Programmez!"
     },
     {
       "title": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di - Boursorama",
       "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOeHItWGNIbjRmelpPS20yQ0ZTdXpRc016V2UtaTlzdHdBY2NTMmFQeTM5NUZ6cUs2Nkw2dWlZTlB5THZodEQ1REVRSGhPZmJmTnZUSzlMRzdTU1QybExORW4wZ0I4TjBLMjlZczRkMFN4QkhKalptQWFGdzRZRF9YLXV0bHZ5cTFWQjlEUXlSRGZYZ2JwT0l4eUdjS2tQQjFuaUx0WlBnRmxIYUJreTVobWJJR1FzajYyV3VpR3o4d1BybjJ0bVY4akYzdGhSX0xVWjk5cUlUSzdUWnhabVlLTDJBaEJvU0hEUjJhU1hwWTVzTy1hT0lBeDNWT1lJRTdKOHIyOFIxczFkbjBPd2c1NnBnV2pvNWxkLVVMMVgzV0dzbFVPblYxNXpqaGljcDJvQkFfVNIBugJBVV95cUxNcXZkcmlWMlZxRFRKQXh5RmpoZmU4RlI5dGFXemtqVGxnZ2U1WlRjUlZuVzJfd2NUaXc4VGc0SFhFTmJMMnc5X0owOGFCMUoxVGZ4cU55TUFLOXZrU1c1Z1VNZTN5NjN4SDlqRUtMS0hGdndsU19TelZncEVZS29nM25fVUU1ak1MbWV1ZXNBZGVISlU5c25QNWtIRC01YV9VMDBmV2E5RnIwWmRZZ251ZHRFWUduZHdTWXh4RW5qd0Y4cTlBc0FKTTdGNm9RQ1pGZnVRc3k2VDViLWZ4YWJTbVNER0pSMHpPV1RJcmpDb0ZUaHI0RVVXNm9fOGdQZ3JWWWw3TjNleHctaHQ4Y3NKeVJfWE4zM0ljX0FLUmhWOG55MmFNTjlQR0lweHBtNUpQZVNKUkZpYkV0Zw?oc=5",
       "pubDate": "Fri, 11 Dec 2026 08:07:00 GMT",
       "description": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di Boursorama"
+    },
+    {
+      "title": "IA : le recrutement face au risque de tarir l'expertise - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGphM3hoN2RhOHNua2lpcEMwdGotMlZJM3VMb2xreTcwMjhzMWxJdkRmSWEweXc2N0NkUUxzTTBWUW9oUE9DRVUwN0RCM3FxNGplaExoSm1UNGJHWU5xd01WRXlEQzJ5ZGJxWHNYcjUzbzc4Ulk4RzNuUDN3OEotWGVDelBGUUt4aF9fdQ?oc=5",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "description": "IA : le recrutement face au risque de tarir l'expertise Brief IA"
     },
     {
       "title": "Anthropic relève son évaluation des risques catastrophiques liés à l’IA, son directeur général critique les dirigeants de la tech - Zonebourse Suisse",
@@ -148,28 +142,34 @@
       "description": "L'AISI britannique publie trois projets de lignes directrices pour encadrer le développement des IA les plus puissantes lefilia.fr"
     },
     {
+      "title": "Anthropic stuft KI-Risiko neu ein: Was passiert, wenn KI ihre Nachfolger entwickelt? KI beschleunigt ihre eigene Entwicklung - Xpert.Digital - Konrad Wolfenstein",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aMnBRMk9LVW5yU1Z6TkR3cHltLWIzMXlDc0xHajZiRF84ZHJwVTlBcTN3R0dWbll4YVotQmNoLWphbEF3bW56b3dwMkh5aE9PQ2R4ZXRBcVZvR1RYWm55V2dla0ZTczVxcDdLT05CQ0XSAXhBVV95cUxQMzZoNHZ5d2VHam90Y05SeGk5bmd3bTdNMGRyMFRHa1Z6R3NqNmFrQUZYNS1sVTFTWFRwU1pUemFUN1JaRGhsaEZoalpCdVNKN1NLdXAzUTdKMl9CeVhFMVFVOTFYWVFfV2ZMY3NpRlBDaUdIdVc3Y2g?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 12:51:28 GMT",
+      "description": "Anthropic stuft KI-Risiko neu ein: Was passiert, wenn KI ihre Nachfolger entwickelt? KI beschleunigt ihre eigene Entwicklung Xpert.Digital - Konrad Wolfenstein"
+    },
+    {
       "title": "Startup sans Ops : le vrai risque n'est pas de ne pas avoir de DevOps, c'est d'en avoir un seul - JDN",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREFkVUJ0N0tHUG9kblJTUzh5NTlBSmRfTHFMS1piVnhkOFhaNWZrNXBoNmZIYzlMWld2RGxVUE9ZYUM3S1dzOFdWMFJxWVpZUVBacGlZQ0Jxak4yZVMtQ19qdVNnRjZXRnJ1SmQtbUt6UlNaUlFWWmx4dUVzRFdRMHpudjVoMUtOOGJlVEUwR2hpZWRQX3YtNWtpTDdSV3Y2cERTaVNhRHRIYjdQVlUzanFuczQ3MnNka2pwcTJpMDdBcUozcUFPY0pMR1Etci1TalE?oc=5",
       "pubDate": "Thu, 10 Dec 2026 09:10:54 GMT",
       "description": "Startup sans Ops : le vrai risque n'est pas de ne pas avoir de DevOps, c'est d'en avoir un seul JDN"
     },
     {
-      "title": "Le dépôt d’ETF Bitcoin de BlackRock signale un risque quantique non mentionné par son directeur financier - Yahoo Finance France",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajg1eXVrYWYyOHZaaEhoSU1RVm1CY28ycVRnLVVzRTNUVjBtaDhLWkF6elNRa2hoTzhuVUI4TGpFUXg4cTlFa1NjUFFHWVE3aGdPS0s1b09OMmx1SVRUTUtCLWp6d1ljZ2VYQWFwNjV5NDcxREZMdXA1WWRxYWJtdzgybFM3QXlLek9tV0JPeGZYQzJqN245aVFB?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 21:10:00 GMT",
-      "description": "Le dépôt d’ETF Bitcoin de BlackRock signale un risque quantique non mentionné par son directeur financier Yahoo Finance France"
+      "title": "La mise à niveau Glamsterdam d'Ethereum risque de perturber jusqu'à 15 000 applications automatisées - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWVJQ2tBUld2b3d4RzNjc0lDX2JSSldtR2F6UmpsTEdYVFpwUlVRMDBtLWc0NXFFdUE0VzJyTWhOV3NrOHRGUDRPUkNxN1JpS2REZzlKaWFlcjE0YXgxVTAzOTNvM1RiVmFMV3VVZXJLOE1yNzNldkZvR3RubUdrWk1BUS1Ma3dFTGhCUld2elMzS0NBS1ptX1BxVlVINlVPeF9ldk9Sdm4zdHpGU1pNU3Vn?oc=5",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "description": "La mise à niveau Glamsterdam d'Ethereum risque de perturber jusqu'à 15 000 applications automatisées CoinDesk"
     },
     {
-      "title": "Anthropic IPO Buy wait or avoid Seven questions investors should ask - Saxo",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQzNaVnlGMGptSkdlN0d5ZFFMdmZER0JjQkM0cVRYUWNsdkI4QmVqYTlFYWt0V0syR3FKbXBNN3k5cFM1M3lGMWVDeTVaVjVHbk5oRVVXUEtfVlFjMTlJelFBdWN4NDhwQkstcnE4cHRyQjZyNll6NThicFVQQjJHdnN4ZUhqaDJ5cV9kNUU1MktzOE1KcW9ldElROXRaUEtBcGJOaXNrZ016TG1tTGdRdkdHdE94bFhBSUlpTjAxMl9zbzFTd1RHUG84cw?oc=5",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "Anthropic IPO Buy wait or avoid Seven questions investors should ask Saxo"
+      "title": "Éthique, confiance et régulation - ActuIA",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53WGpfYnBfRTlUd1lFdWlwM3EtUGNNcTNsZmg2TDVJdi1FdDNnY01DUGtaMkxDRVBQRTlJWHBTeVdvd2dUUkRPb0s1dmxNUnByU3JKNjlkVGdMYnd2aG5pNjJHaVZ6WlhDaFlNT2VvQVc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 14:25:30 GMT",
+      "description": "Éthique, confiance et régulation ActuIA"
     },
     {
-      "title": "Le chef du MI6 avertit que l’IA risque de dépasser le contrôle humain - Investing.com France",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHJzTlhSelZtRXBqMk5DZjZpQ3NRTjN3RG8tcXpTeUdVUEp6NGdrOGlnbWhwdzJFckotTUo5cEVfd3o3MUVBa3c5Z2NvTkQxVE5SNnlrak1ZQmluTjNoME9tRVplWDI1ZlpFZDFneDZ3d2JqZ2EtdjFscmlTOGVVNE02SFVsV2N5TngzdEVKV0ZBY25RNnRfOWJTaGtaMmlCNEkzanVEUTFGVzQzZGg2dXU5RkZuLTFGOGNN?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 18:09:00 GMT",
-      "description": "Le chef du MI6 avertit que l’IA risque de dépasser le contrôle humain Investing.com France"
+      "title": "Bitcoin : ce développeur spécialisé dans la résistance quantique se met à vendre ses BTC - Cryptoast",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVF94T3kyMzFKTVNFZDR1QnlnUHJqX3QtY3N0NTFUdWxVdF9teXlRWTJ1b0dsUDJ4WHZYci1TdVBwYUZqY3ozYllrT3pmc0NTYUs3OWxNOW1TUjJrNXZHSGtCeG1QRlp0OEhsRnptWmpRcm9CRXhWMm9rbkhXeFFsY29XUmFueXF5bTlhdW5lUmp6NVZFTWc?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 11:02:58 GMT",
+      "description": "Bitcoin : ce développeur spécialisé dans la résistance quantique se met à vendre ses BTC Cryptoast"
     }
   ]
 }
