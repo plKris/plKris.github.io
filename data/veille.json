@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:21:38.358662+00:00",
+  "updatedAt": "2026-12-17T13:20:03.486177+00:00",
   "themes": {
     "articles-theme1": [
       {
@@ -29,19 +29,38 @@
         "description": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle Solutions-Numeriques"
       },
       {
+        "title": "Avec Project C2, AWS traque les bugs logiciels que l'IA ne détecte pas - Le Monde Informatique",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekc0aTZYc2c1dGxocVdXYlNxNTV4aENQVWQzcE4zRHBMUWNMQl8waWt1ZzVpT3M3cTJzeHBNMXItVnlaQTEyZ0xlQ19ORWpzc1hKZzlKUy11b2RMcmZ6Y0hiQWJDamluQzJxcE9haU4yVERhMDJ0bmNLTG02SnJFYnliT1dOeXJSWVFITGExM0RCRllsWXZKWEpuUHNpZmFHRGpFcWVMUkZMVy14NGFZUEZyT0lMdw?oc=5",
+        "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "description": "Avec Project C2, AWS traque les bugs logiciels que l'IA ne détecte pas Le Monde Informatique"
+      },
+      {
         "title": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain - Archimag",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDRnM0pxcjd1Qkp4UmY1M3J3UjY4ZHpsS0hralo5dUN4UGNqbjd3NW9fQXIwQ2JRQVlGQXNDZUZhWUc4OXVmblplM3Z3YW5Jdk5mSGo3ZzRfaW1xQ2lVM2RMaGItUFBKd0RhakljTWxWekxUNFdOT25wMzZuT00xQkxaeHJBRzQ5Y2FLTFg5RHdycTJUN2VfTktULTlSck0?oc=5",
         "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
         "description": "Agents IA et vibe coding : comment Sage imagine le logiciel de demain Archimag"
-      },
-      {
-        "title": "Proton lance Lumo Code, un agent IA open source pour les développeurs - Le Monde Informatique",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1lxNWJyNlJkZ3JfZlpJMzd3Y1JNTlJWWU1BNm9RcXpwWlU3ZDQ4Z2xydkxoeFJ4WklLaDliTDVZN1djbXhBWkVncGgxVmtPYzBVdmFEU1R0UllPamtnWUJMdElQQ042cDNMSkg5azdST3JjeFU4TERPT2pFZUFaSXhjMEJtRzR4ZHZESHBwMU10c01CTU5ndGQwN1BqYWVMN2gxSjBjY3oydkYyVU5hQVB5eU5iWEZx?oc=5",
-        "pubDate": "Tue, 15 Dec 2026 14:15:51 GMT",
-        "description": "Proton lance Lumo Code, un agent IA open source pour les développeurs Le Monde Informatique"
       }
     ],
-    "articles-theme3": []
+    "articles-theme3": [
+      {
+        "title": "Comment l'IA bouleverse les métiers du développement logiciel - Les Echos",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGQwTno3VzNKSWotWmNxS2ZPVjdSbnlIZUpERk9LdXc5Qk9GNVhWdFYxNzZCVUk3bkFiUHpfVDNyZ09yWDNhOUtNZ2pIVmpqV2x5WXpYSV9FWGp6NXZ4LUlaMXN0bGlmeldnVUVwdDhHSEk5d2YyZUdBUm1OUFRRTmFLUF9iSDlKVEEwQWZHa2lJcEJSS21MTEJGd1psWGkteFlHcTB4UE5taEE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "description": "Comment l'IA bouleverse les métiers du développement logiciel Les Echos"
+      },
+      {
+        "title": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle - Ouest-France",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQRzFwSGVDT2NfSExvdm4tUFZfMFE1aEk3LUxad094Z2JhUVBwZkFJRUlXWURMWVRTczlpY0NkWVF6dDR5U2JyQk1vWmZwRzY5ellwUWlnMUplMHlrdkk2TkhmeTJBanRMU0hOWG9CbnIzRTVLOHlhNjJudks4N2lpVHM3WXB1bzRhcklpaVBiNmdUSmlZb3d4MjYtLTY5TDR6bnhybW55UElnanhMOTQ3YXI2bzhIYlpvSUYtOWhERE9QQ244UGtBS3V3dzc1R1c2VllBVlZ5V1ZkOFhESmFmSlJ2Y1gxUFJDZmdkdXZla0d0RGI3UDIybmZPMExJNENTaWRZVzRkbEpiMTh4LVhtRHR6X0FpRjMzc3FOQkRRak9VYXFfdkYxMVdEVGdOcklaXzF2clRRbTZrSzVtYXFBNHZ0dXRHTVZYekE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+        "description": "« On est passé de 40 à 17 dans mon entreprise » : les développeurs, en première ligne de la révolution de l’intelligence artificielle Ouest-France"
+      },
+      {
+        "title": "Développeurs, la grande dépression - JDN",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3dzTHZ4Yl9BMXFIU0RFcXphcjJxcDJQMGJheFN2X2tYWDA3REF4Z3hBTkFhX2NxY29maDVMQmVxQVViNnFRcWpOZHlWZFBxZVo0Ti1YMEhVRE95YkQ0MW1kWkxFajdiaXJSbGtDcGZ6Tk1nRnhLRC1YVDdvMUxqNi03M0RhOGZPZjlOQmNrUWdtNHNjaXA2c0VsQWx4QQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026 10:36:38 GMT",
+        "description": "Développeurs, la grande dépression JDN"
+      }
+    ]
   },
   "global": [
     {
@@ -69,16 +88,22 @@
       "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
     },
     {
-      "title": "Éthique, confiance et régulation - ActuIA",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53WGpfYnBfRTlUd1lFdWlwM3EtUGNNcTNsZmg2TDVJdi1FdDNnY01DUGtaMkxDRVBQRTlJWHBTeVdvd2dUUkRPb0s1dmxNUnByU3JKNjlkVGdMYnd2aG5pNjJHaVZ6WlhDaFlNT2VvQVc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 10:58:28 GMT",
-      "description": "Éthique, confiance et régulation ActuIA"
-    },
-    {
       "title": "« Je profite du moment » : en Israël, un développeur informatique face au chamboulement de l’IA - The Times of Israël",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDhSSm5zVGtJUzZfLWNIVm8xaDFrdEE5NllvUzc1bEVIMDRFcGpIZS1IajA0bFRyaERtRE52VmZYNjQza1VObExXMlZ1dDJUT0tabGJndENwaFdyejd6Z1lOWUQ5R200cDY0OS0tSzJoeTlfN05sbVBqMTZqRlJjM0YtQUZpcUQ5YmJ4ZFI2S2J0VmZYRlNmTWNaWVVqbTRfRElzYlZWbzhGNjRzX29hRzJJZDMzdU1U0gG-AUFVX3lxTE85RXg4dkNIZzBpQzZrQ25zdW1zQVdwYVoyODBPZEFMMG50aWZhOHVtVDNmdUdnejhKaHdQMUdvOU1VamZuUGJ0TnQ1czNVX2FJc0kxYTZDZG5QWGJaUFBxM3pMVFFIM2duUXdzanFxYU4zVzhBZzhBelZHVS1kMHIyMnlmZ2lXd3hMVlNiSjdCTDl6X21ya3JWS3hCbGNEcTFTdXVBSEthblhSOVlkTms4Q2twWkRudjJjZ28zVVE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 08:10:02 GMT",
+      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
       "description": "« Je profite du moment » : en Israël, un développeur informatique face au chamboulement de l’IA The Times of Israël"
+    },
+    {
+      "title": "Ces métiers que l'intelligence artificielle menace - Boursorama",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnlGTHJjNHNYY2I1ZzVPWTJYY09BNnViN18xSnpnTWdjelFyNERJVUY4alVoT1NDamJZM1BTemY3NTZPWjg2QW9taFhQSG1XWVpLdGpTZzhHYWdPbHVYSWZ6UzBsb3ROOW1uR3pjakdQa2c2MnhZaWhUMFVMOTluTmFjV21EcEI0WFpoN1VwaFJPa2VwMzg1WjVaMGZ2RUEwdVQ1bkl1ZUNqcUh2OVBVTm93dElHSVdSZ0NTbjN1MmJDWkIwWm1V0gHMAUFVX3lxTE5lemdWeGZkMlQzZHRKRE5EdF9HQk5jN2xTaFZXTVR5TDJmWk0tblhNSkVUbTZJMHhzVlpwdjZ4WkVEVlkwWE55RGh0bGFLRW0zTjVRbHZVWTdUQUJHV2ZObU5DcWR4aWo3cXhUUi0xdklMUVBnMkxDdFdyQk5hWUF3R1ZpUFdCSFBiZVNxQXhSQUtNTVdtbzVuTGxRUmQ1QnFHQnE1R3BXaVhrWWc3cVp1RDBhZW9yMEtraG93YWtvTGxKcm90Z2ZoUkRFZg?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 07:36:20 GMT",
+      "description": "Ces métiers que l'intelligence artificielle menace Boursorama"
+    },
+    {
+      "title": "Éthique, confiance et régulation - ActuIA",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53WGpfYnBfRTlUd1lFdWlwM3EtUGNNcTNsZmg2TDVJdi1FdDNnY01DUGtaMkxDRVBQRTlJWHBTeVdvd2dUUkRPb0s1dmxNUnByU3JKNjlkVGdMYnd2aG5pNjJHaVZ6WlhDaFlNT2VvQVc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:44:52 GMT",
+      "description": "Éthique, confiance et régulation ActuIA"
     },
     {
       "title": "C'est \"le moteur de l'économie moderne\": une faille informatique majeure menace les systèmes de milliers d'entreprises et pousse plusieurs États à lancer l'alerte - BFM",
@@ -87,22 +112,10 @@
       "description": "C'est \"le moteur de l'économie moderne\": une faille informatique majeure menace les systèmes de milliers d'entreprises et pousse plusieurs États à lancer l'alerte BFM"
     },
     {
-      "title": "IA : emplois de bureau, créatifs, fortement féminisés… Quels sont les métiers les plus menacés ? - Sud Ouest",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVkZLTUoyT29IT0ZvaGN2aTJveEtVYVY3Z0pzWUFXSDhfcWk3YlRUdWlwSTJ5NnRhQ2RrRVFxR2ptbzh4UFhPYVpkc1hBY2lzX2l6TlR6NVo0X3p5M2NWckQ1dFRPY1lmeEVoRnFzeTctbjJZOVpTc2cwQTAycWRTZmRYbmd2OG5sSHA0d0hzaXdUbURTYjBfX2p2M25wWmc4Y0wycjJxWUttY2Q4d19uazhzbTJRSzg1aDR6bU01R2szOHNPeTRjbUlJVWpwRUloWFBYc1FlN0JvSGRzY29oa2Joanh2N1BqT0VScjE4TS0zRks5VGZQM3ZSX21KcDA2YmlBNi02UQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 06:31:31 GMT",
-      "description": "IA : emplois de bureau, créatifs, fortement féminisés… Quels sont les métiers les plus menacés ? Sud Ouest"
-    },
-    {
-      "title": "L'I.A continue ses ravages dans le jeu vidéo : 54 % des développeurs licenciés toujours sans emploi et ça ne va pas s'arranger - JeuxVideo.com",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON0t4Y1BnZUJYSVMxN3lhV21vYTl0bWlQYlFNMURxcjdiRTFTLV84aHZQVnN4ZGl5bEhVQWxOWHlQQWtVM0pIV092bU81TUNuTWZoYVQzZDJIOGZNUExYTmxJS0RlZ2ZSb0I4SVFYYzFkc0dJRVZhYnBmR2RabjdRMTZwM3NYZmpCcE1rNUR5R3Nhb2NRc1M0bXdPUVM1b2s4Y3ltazZ4VUpHQU82WmdIUFFzeDZ1SDRwV3hkNno3QmVFUGdDc1NEZl9PNkktaElFR3BhQmNYVkROVUlQb1I2YTRFaDk5SUZ2TzlOaTFiY05pSGFPcHlTRA?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "description": "L'I.A continue ses ravages dans le jeu vidéo : 54 % des développeurs licenciés toujours sans emploi et ça ne va pas s'arranger JeuxVideo.com"
-    },
-    {
-      "title": "Anthropic qualifie le risque de R&D en IA d'« incertain » et retarde le développement du prochain modèle - Quartz en Français",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWYyMG1rajlMamdHLU1CbllsekRkbHNLLTN0Y0d6X3F1cngwTWJfTVBmZDlkVGJKTTJPTFlDcXdkUW9fUVEySDhjNEp3WDF0RThxenoyU1JNSjhiMzdUUS1paW1FeHFGY3A5OWUzM3R3R1BPQzR5MVBFek9CVVVIVVlMcw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 13:15:27 GMT",
-      "description": "Anthropic qualifie le risque de R&D en IA d'« incertain » et retarde le développement du prochain modèle Quartz en Français"
+      "title": "L’IA n’est pas près de remplacer les développeurs selon le boss de Konami - 20 Minutes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0RlRHpBTzgtQkVHLU9fcnI2MHRxQzRCZmQxYUxpTU5DNTZZRE1sXzJyRThEdTJMdmFyWUtPV0NuQjdtbl9IdnpqOWhZemhiQ2dUaDJCQXl6N1doX1V3Q3l4dHZPVlBYeFhycWNYRExPQ0NFbWRYN3Q3MXJFRzFFaTFtaXdNSVNBRjJhU0dfem4ydTJuYVB2OThJU2RuRUl0a3NoTTY3blhSR09UWGd4U1RIMEY?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "description": "L’IA n’est pas près de remplacer les développeurs selon le boss de Konami 20 Minutes"
     },
     {
       "title": "Développeur Ethereum : migrer les portefeuilles face au risque quantique est plus risqué qu'une attaque - CoinMarketCap",
@@ -117,18 +130,6 @@
       "description": "Se précipiter vers des portefeuilles résistants au quantique n’en vaut pas le risque, selon un développeur d’Ethereum TradingView"
     },
     {
-      "title": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di - Boursorama",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOeHItWGNIbjRmelpPS20yQ0ZTdXpRc016V2UtaTlzdHdBY2NTMmFQeTM5NUZ6cUs2Nkw2dWlZTlB5THZodEQ1REVRSGhPZmJmTnZUSzlMRzdTU1QybExORW4wZ0I4TjBLMjlZczRkMFN4QkhKalptQWFGdzRZRF9YLXV0bHZ5cTFWQjlEUXlSRGZYZ2JwT0l4eUdjS2tQQjFuaUx0WlBnRmxIYUJreTVobWJJR1FzajYyV3VpR3o4d1BybjJ0bVY4akYzdGhSX0xVWjk5cUlUSzdUWnhabVlLTDJBaEJvU0hEUjJhU1hwWTVzTy1hT0lBeDNWT1lJRTdKOHIyOFIxczFkbjBPd2c1NnBnV2pvNWxkLVVMMVgzV0dzbFVPblYxNXpqaGljcDJvQkFfVNIBugJBVV95cUxNcXZkcmlWMlZxRFRKQXh5RmpoZmU4RlI5dGFXemtqVGxnZ2U1WlRjUlZuVzJfd2NUaXc4VGc0SFhFTmJMMnc5X0owOGFCMUoxVGZ4cU55TUFLOXZrU1c1Z1VNZTN5NjN4SDlqRUtMS0hGdndsU19TelZncEVZS29nM25fVUU1ak1MbWV1ZXNBZGVISlU5c25QNWtIRC01YV9VMDBmV2E5RnIwWmRZZ251ZHRFWUduZHdTWXh4RW5qd0Y4cTlBc0FKTTdGNm9RQ1pGZnVRc3k2VDViLWZ4YWJTbVNER0pSMHpPV1RJcmpDb0ZUaHI0RVVXNm9fOGdQZ3JWWWw3TjNleHctaHQ4Y3NKeVJfWE4zM0ljX0FLUmhWOG55MmFNTjlQR0lweHBtNUpQZVNKUkZpYkV0Zw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 08:07:00 GMT",
-      "description": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di Boursorama"
-    },
-    {
-      "title": "L'AISI britannique publie trois projets de lignes directrices pour encadrer le développement des IA les plus puissantes - lefilia.fr",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdHJEdUJ1Zm05YXE1eFRScHBUTXNSSVRBODQybDdVQl9DNExDNWMyZExDQVV0Ry1pa2I3SEU3Xzdpb1k5RHdWTkd5c1NRbjdIQmsyZE5LOVpLaGZQWHNabzNvWjZOWHRoblBDWTd3aWR4X0lBa09iYzBkclVyREI3amw4eGdwb3owU0R1SGxXbllfZXd2ZEg5bWh6MHFHanQ0cHVINk9Wb2w1dGZWT1ZFZDA0bFZHdTYxNzZpU1pEVmlwa1pPQW5BRUpqWk5mb2NYM3V3RURDaldMRFlkWENncTdKcFVUbmROSnk5Tnh2dw?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 17:25:49 GMT",
-      "description": "L'AISI britannique publie trois projets de lignes directrices pour encadrer le développement des IA les plus puissantes lefilia.fr"
-    },
-    {
       "title": "L'ONU préconise de responsabiliser les développeurs - Brief IA",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ1V2aVZsalBmbms5bDJldGpvTTBSaGVBZzhFOFZCNWxNSHVfdlY4NjBqcENheTN0Vm16M19NYmlSQVBZR3Q5X2VDWVQ3bTdqanJsX0J3X3k2aHcxYklhMnlOY25acER0a0FBLTZmV1dsWGcxVlpwRjMtTU03emNGWlY2dUhSTnVpc3c?oc=5",
       "pubDate": "Mon, 14 Dec 2026 23:05:10 GMT",
@@ -139,6 +140,24 @@
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQko4Ty1hU1VXem5keTVVSzluWks1dGp5TjFWcHU1RnhDeVBKbHhycEZWazYtcEgza0UwUVFkZEpzODd0dVdKdE9VUXVTNW5XX2IyZTJNRE5PUDFHWlQwQXhMT3ZWNTA2TUpkd3VBVFA0RGtJYnlZd2h0dmo0WTY2anJXVmhHQUt4ZEZoZWotR2d0d05TcnNUY21SRXhUdEFxVVNuNTdocENYUXVtTi1xVkhpZVZsejhpUkd4VVYyMmRmRnVUQmljSndhNDRmRUhEMGlZRGtLUHd2UWJtdW8waXo5WVJtSGktZ2NCZEpqb3B5VGNsQVpuUjg0MXF4QjVJejFreU5DZEpfUkVzT1E?oc=5",
       "pubDate": "Tue, 15 Dec 2026 10:48:18 GMT",
       "description": "Près de Nantes : ce nouveau site permet de faire des listes de cadeaux en ligne gratuites et « sans risque de doublon » Actu.fr"
+    },
+    {
+      "title": "EUDI Wallet : les Français acceptent plus de contrôles, pas des démarches inutiles - InformatiqueNews",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmZMVkMxZGlOc2FubUVWb1kxR0JnT21VNmZEbDRhQmlsYmFFXzBHa0g1TVZIeEV0Yi1pQWRnM1JQa09mUHJRempXWjZhTGhDYVJGWVpnbk4zOUE1R3pMaGlacWZWbFcwY01TVU9BQnVfRHBQUjlPMUhDMUwzM1NiajBtbTM?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 13:30:00 GMT",
+      "description": "EUDI Wallet : les Français acceptent plus de contrôles, pas des démarches inutiles InformatiqueNews"
+    },
+    {
+      "title": "Anthropic IPO Buy wait or avoid Seven questions investors should ask - Saxo",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQzNaVnlGMGptSkdlN0d5ZFFMdmZER0JjQkM0cVRYUWNsdkI4QmVqYTlFYWt0V0syR3FKbXBNN3k5cFM1M3lGMWVDeTVaVjVHbk5oRVVXUEtfVlFjMTlJelFBdWN4NDhwQkstcnE4cHRyQjZyNll6NThicFVQQjJHdnN4ZUhqaDJ5cV9kNUU1MktzOE1KcW9ldElROXRaUEtBcGJOaXNrZ016TG1tTGdRdkdHdE94bFhBSUlpTjAxMl9zbzFTd1RHUG84cw?oc=5",
+      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "description": "Anthropic IPO Buy wait or avoid Seven questions investors should ask Saxo"
+    },
+    {
+      "title": "Vite CVE-2026-140097 exploitée, versions et correctifs - Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWQzZG1JZDJ2UXFuOGtjckROR1ZJa3N1NDNYdW9yWG1RME1INkVMdUNYajhBejd6VzFPbnNoTjFzT2IyblA0a0Y3MHpxc05rTnBxcVdVWDd4OXEwZzh4aTdsTFJHRkVnTFdmeEZ0bEdMRDNDUzZseDJ3UDhUdXN2eklFTDJlQXVEeURmVzBTZVJXTlcyRUlFeU94VklVODRITjFsUi1mTQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 15:23:34 GMT",
+      "description": "Vite CVE-2026-140097 exploitée, versions et correctifs Meteora Web"
     },
     {
       "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients - ActuIA",
