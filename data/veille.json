@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:57:48.875402+00:00",
+  "updatedAt": "2026-12-24T14:00:18.150925+00:00",
   "themes": {
     "articles-theme1": [
       {
@@ -9,25 +9,19 @@
         "description": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie Le Monde Informatique"
       },
       {
-        "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité - Le Monde.fr",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
-        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "description": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité Le Monde.fr"
-      },
-      {
         "title": "La sécurité de l’IA ne peut plus attendre : Nous devons prendre des mesures fortes dès maintenant pour protéger le public - Microsoft Source",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGtUNGxFRmFCSHg2QmN1ZEFBVnhEQTNtQk1iQnpXdzktOE9abXU4cUJKX1diN191cEZCdDBodEladkFkZ3NNNkd4bU1uZkRuTmhBZW5BQXA5dGdaak00cVZGUEtwSW1SYU9kMmo3YmxFWkhZVE5DMzRyWGVDVVdzVUhVb2FKTFUxNGw3UFVIREx4eW1TWGl5VGdFa2E?oc=5",
         "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
         "description": "La sécurité de l’IA ne peut plus attendre : Nous devons prendre des mesures fortes dès maintenant pour protéger le public Microsoft Source"
+      },
+      {
+        "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité - Le Monde.fr",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM2FWZXozdmYwQzl2Q0RnVlhUQmRqWmI5ZlBhRzc4eVZENzVfZnpHUVJtREtLMVVPQ0xlc1FUNmRoV2FzS2ZkUXUyaFFET3U2eHNFVmlveUlaSDFRZjl6MWRiZFBPcU1VY2EtLWdNbkFpWG02MzRJLXFBejVFQWFBY1AwUEZ1T1pIeDRCdndqT1FRUWZodFJRamF5RUdqOFQ3V0lpMF84TUlGVkFHYWo0QmZWY2VPZnR1Y1AzdjY1RlJzZWlZQzI5WHdhRkdJS2thcmZQdVFRbklHWG8yN1pWamNaNVVYR1hMZXRybzI5OGVXV0RhT1Ew?oc=5",
+        "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "description": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité Le Monde.fr"
       }
     ],
     "articles-theme2": [
-      {
-        "title": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle - Solutions-Numeriques",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPXy1qaEtKNV8yNmFKbDl0ak14Nm5xZW04RTB1b2ZNdVlOcjBGS3g3WG5vTUhBRkRIaXpfeEtaaFBTOTJFbkhKTmI2bDNzem05blZVNG1zWmlHNmtTZ2hWSERrZzh3S3pZVGtGbGlScS1LWkcyekFjZUhTNDQzVl8tdXVDSmV3ODVPREtqQTJtX2RmNGNaYm5sd25mZHI4YWRBMWE5OFFFQ2JsQzBscGhLeDRjaHM4ZF9wNDJmbXBGbjRmX1hI?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "description": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle Solutions-Numeriques"
-      },
       {
         "title": "La ligne de commande Genie Code est maintenant disponible : un agent de codage local pour les données et l'IA - Databricks",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2wzR1g3a09YOW1KV3c3Y19iY01mTlcyUjJmYlBOWDhzNFd2ZThpNDJEUkdxOWp3MnhjR3pmS2ZjU2h3clZ4QjljVWVIM0RjTXVTMXBJZlJXNVEyQWVCazVnT1pSOF9YcTBRWEZjS1BsU3FZRU5qb0M1emZ1V01KblNzLW9RZERIQUItREZENmI5c3BBYVNCNkRWV3V6aFdLM3c?oc=5",
@@ -39,6 +33,12 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUNlTEFZckFZMUg3Q2prd0FYMWZFMWIyY282U1k0OWNSY0FrbGNIaXNmc2c1RjhWbWFCQjJ6NlFDRDhTQng1amdiWUtETHFmcWl4TTIyYndhMlMwMzZwTTlTaDNmZ3RnelQyeFZzMEpPNkRONjFfbFU4ZnBLZEdhZEViUVFxZkJGTjhiM2F5V0E5RndWUHpNTDgzUGlfWWVIZU56dmh4dzhFa0I1Z1otUmF4dkE0U3VPSUNJ?oc=5",
         "pubDate": "Mon, 21 Dec 2026 09:51:12 GMT",
         "description": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA Le Monde Informatique"
+      },
+      {
+        "title": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle - Solutions-Numeriques",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPXy1qaEtKNV8yNmFKbDl0ak14Nm5xZW04RTB1b2ZNdVlOcjBGS3g3WG5vTUhBRkRIaXpfeEtaaFBTOTJFbkhKTmI2bDNzem05blZVNG1zWmlHNmtTZ2hWSERrZzh3S3pZVGtGbGlScS1LWkcyekFjZUhTNDQzVl8tdXVDSmV3ODVPREtqQTJtX2RmNGNaYm5sd25mZHI4YWRBMWE5OFFFQ2JsQzBscGhLeDRjaHM4ZF9wNDJmbXBGbjRmX1hI?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "description": "AVIS D’EXPERT – L’IA au service des systèmes existants : une question de données, pas de modèle Solutions-Numeriques"
       }
     ],
     "articles-theme3": [
@@ -70,16 +70,16 @@
       "description": "La sécurité de l’IA ne peut plus attendre : Nous devons prendre des mesures fortes dès maintenant pour protéger le public Microsoft Source"
     },
     {
+      "title": "Dossier Vibe Coding (3/5) : Un risque cyber à contenir d’urgence - ITforBusiness.fr",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHJuZkNuSVNyWUxGWklDRTh5S1pQaWJaQ2dZTGF0SVlkNFNnNHF2OENWSGZqVDNEOGFiaXBWdS1KZW9BbVFGT3BVX3ltV1B5cW9kQmo4NVdLWVNTQThlS21rOEZ1M1B2UlhmYnctemZnM0N3czlEaXM2RmVwOVV6Uml3QQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:01:48 GMT",
+      "description": "Dossier Vibe Coding (3/5) : Un risque cyber à contenir d’urgence ITforBusiness.fr"
+    },
+    {
       "title": "IA et cybersécurité : combler l’écart entre risque et remédiation - Les Echos",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE1KWlBEbmhDLV9nb0tCbzhTZzdQY3pIaFN6bTJWdGJ0TXZidnJuTldqZ2dVNkFSZlFaV3Fqbk9YNVViNEpRSUJDcEhZMThJNXBMVEpPNVEzc2RkWm9BN25XbVlaQTJhSXN0YWRmNVlGOW9tS1R2SlhSYlFULVJKbEgyb2lKM2oyQ0dnYnA2RDZaRi00QWZweFBKSnlrZmdjdFVKdm1mY3Z2aFZmbVB6Wk1pWWppVElNYWRwVWp0VnU1Zw?oc=5",
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
       "description": "IA et cybersécurité : combler l’écart entre risque et remédiation Les Echos"
-    },
-    {
-      "title": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? - ITforBusiness.fr",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11SUNqQk9PVWczaFRfM1pvWmFZNGRlcjJ0clIzRnNGMmpRckg1LTRoc0FsemRTbThGNGxXdkRuUnB0RHB2NWtzTHlVZ1NzZVRZeF9zQ0otQU9RTHRaeDFlVVo3LXQ2cW9OSUZvck15bVlGVFpGeVJSZw?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "description": "Avec l’IA, les entreprises vont-elles recommencer à développer leurs logiciels ? ITforBusiness.fr"
     },
     {
       "title": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés - IT Social",
@@ -88,22 +88,10 @@
       "description": "Paquets npm malveillants, les agents aggravent le risque des paquets légitimes détournés IT Social"
     },
     {
-      "title": "« Je profite du moment » : en Israël, un développeur informatique face au chamboulement de l’IA - The Times of Israël",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDhSSm5zVGtJUzZfLWNIVm8xaDFrdEE5NllvUzc1bEVIMDRFcGpIZS1IajA0bFRyaERtRE52VmZYNjQza1VObExXMlZ1dDJUT0tabGJndENwaFdyejd6Z1lOWUQ5R200cDY0OS0tSzJoeTlfN05sbVBqMTZqRlJjM0YtQUZpcUQ5YmJ4ZFI2S2J0VmZYRlNmTWNaWVVqbTRfRElzYlZWbzhGNjRzX29hRzJJZDMzdU1U0gG-AUFVX3lxTE85RXg4dkNIZzBpQzZrQ25zdW1zQVdwYVoyODBPZEFMMG50aWZhOHVtVDNmdUdnejhKaHdQMUdvOU1VamZuUGJ0TnQ1czNVX2FJc0kxYTZDZG5QWGJaUFBxM3pMVFFIM2duUXdzanFxYU4zVzhBZzhBelZHVS1kMHIyMnlmZ2lXd3hMVlNiSjdCTDl6X21ya3JWS3hCbGNEcTFTdXVBSEthblhSOVlkTms4Q2twWkRudjJjZ28zVVE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "description": "« Je profite du moment » : en Israël, un développeur informatique face au chamboulement de l’IA The Times of Israël"
-    },
-    {
       "title": "\"Je profite du moment\" : en Israël, un développeur informatique face au chamboulement de l'IA - France 24",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWJCcDZjZlh2b2FBbXk0aXF2cWdGTjY2aGh1WE4xZ0QzbzN6QUEyX1ZSNWg1NnFzdDBhMGxUS2VuYTdoc1dBLW5kdFZ0MkJGR1E4UGRWUmhqQlhpSUtMNmREZUxvRmQ4NXU1c002N24xSE9IS1Y2dkFVdHFKcVR4YnQ4Q3ZlX0JvNWNQSWlPX2JvX09uNWppYURpVDktTU9JdUtEMWlVSHFkWEl6ampiTHhPWm1WR0JibDdCQlZIeFBvSHZLdkJxM3dXem1vMlF2SlhLMlE5bUQxeDY5U3ZDaWdqb2JMUQ?oc=5",
       "pubDate": "Fri, 18 Dec 2026 07:17:45 GMT",
       "description": "\"Je profite du moment\" : en Israël, un développeur informatique face au chamboulement de l'IA France 24"
-    },
-    {
-      "title": "Dario Amodei, personnalité de l’année du Time, estime que le risque d’extinction humaine lié à l’IA est « bien inférieur » à 10 % - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaGhYRy11NVlxWnVjd2VDOWUyNGI2RThDRVRpck5qYXdKbVgtS2g0d3UzWjBLSlQ0ZktXdVk0TEltUTBXN0pyd3VoS1hVQncwV2hGYnQ1Ykw4a0I3X2J5a1Zyc3dudEQ5bWNVOGhjNVJBT2VsaFc4RGstOGw1ZnByRERudzl1cXZ6ZEc0dzl6UWg0cXk0RjZFa1o1Uk9MXzhmRm9UenNSb0c0QUFpM2V2R0hBVlZKblpKZjYxQW5fSnE5WEV4VnZRZUZPMWxBSGxjOTFETU5IV3RzdDRZYXhIS2h4ZkNySnI4aE9ueGxYZjExRlN0VmZKZUtSOA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:00:00 GMT",
-      "description": "Dario Amodei, personnalité de l’année du Time, estime que le risque d’extinction humaine lié à l’IA est « bien inférieur » à 10 % TechRadar"
     },
     {
       "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients - ActuIA",
@@ -118,10 +106,10 @@
       "description": "Se précipiter vers des portefeuilles résistants au quantique n’en vaut pas le risque, selon un développeur d’Ethereum TradingView"
     },
     {
-      "title": "Pourquoi CrowdStrike veut racheter Zscaler, et ce que l’Europe risque d’y perdre - InformatiqueNews",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2YzcDdPY1RaVG8xMFpEUklsZFoyaTVhVjk2YzNtZm9ubjhnWEF2N1pxc2FSS2ljejZPTDBnX0lIQmVmVUpSRnlrb3BXdWpmY0pDeURDSzRuRFgxYkJxLWpwaUg1cnVRck5hTVVGVDRhTVBvWVhkQ2NoYWFvTVhRZmlPdU9HWkk?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "description": "Pourquoi CrowdStrike veut racheter Zscaler, et ce que l’Europe risque d’y perdre InformatiqueNews"
+      "title": "Dario Amodei, personnalité de l’année du Time, estime que le risque d’extinction humaine lié à l’IA est « bien inférieur » à 10 % - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaGhYRy11NVlxWnVjd2VDOWUyNGI2RThDRVRpck5qYXdKbVgtS2g0d3UzWjBLSlQ0ZktXdVk0TEltUTBXN0pyd3VoS1hVQncwV2hGYnQ1Ykw4a0I3X2J5a1Zyc3dudEQ5bWNVOGhjNVJBT2VsaFc4RGstOGw1ZnByRERudzl1cXZ6ZEc0dzl6UWg0cXk0RjZFa1o1Uk9MXzhmRm9UenNSb0c0QUFpM2V2R0hBVlZKblpKZjYxQW5fSnE5WEV4VnZRZUZPMWxBSGxjOTFETU5IV3RzdDRZYXhIS2h4ZkNySnI4aE9ueGxYZjExRlN0VmZKZUtSOA?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 17:00:00 GMT",
+      "description": "Dario Amodei, personnalité de l’année du Time, estime que le risque d’extinction humaine lié à l’IA est « bien inférieur » à 10 % TechRadar"
     },
     {
       "title": "Anthropic qualifie le risque de R&D en IA d'« incertain » et retarde le développement du prochain modèle - Quartz en Français",
@@ -142,34 +130,46 @@
       "description": "OpenAI et Anthropic : pourquoi leurs futurs modèles d’IA inquiètent leurs propres employés Les Numériques"
     },
     {
-      "title": "Un éminent développeur d'IA prédit un « Tchernobyl de l'IA ». Devrions-nous vraiment avoir peur ? - Letem světem Applem",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRHQxX1lEMVloOTNjMDd2R05vYjZObkxWNk5PNlBRdFFiVmxOUUU5Mm5ucTlfT04tM0UtNFJyVkpmTUQ4WUMycFVvN3duQXdmSmpqbnBhel9KRGoxLXdYTGNaVUE4OFpZYnYwd29xSjE5c2tHUnM2N1BkT1RMVl9JSUJwYWl5bTNaYy1oWHo5M0U5dnBiUkNkN1ZWdmlvSi1JNXlhZkhnXzZPclQ1MldNOXdZaTdCQ3h2UnZIM0k2SUFDSU1i?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 11:05:01 GMT",
-      "description": "Un éminent développeur d'IA prédit un « Tchernobyl de l'IA ». Devrions-nous vraiment avoir peur ? Letem světem Applem"
-    },
-    {
       "title": "Développeur Ethereum : migrer les portefeuilles face au risque quantique est plus risqué qu'une attaque - CoinMarketCap",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkd5cVZJTlBZYmptLW1LZjhOQmdMR1h6bEE1NlhqdllVZ3JaNkdOU3dHemtVZ0ZISEZXNkctWXFoZmVTc1ZWMWppRHlDQ2pwTkQzRmYyMmQ0d3MxcHJuYm5zazhiWUttZWkzdU5PNHdaVU9YUDN6Rm1oaHpHWWVPOEE5YWplUl9tdU12aW1Mby1lOEZnQUZwNQ?oc=5",
       "pubDate": "Wed, 16 Dec 2026 14:30:00 GMT",
       "description": "Développeur Ethereum : migrer les portefeuilles face au risque quantique est plus risqué qu'une attaque CoinMarketCap"
     },
     {
-      "title": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di - Boursorama",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOeHItWGNIbjRmelpPS20yQ0ZTdXpRc016V2UtaTlzdHdBY2NTMmFQeTM5NUZ6cUs2Nkw2dWlZTlB5THZodEQ1REVRSGhPZmJmTnZUSzlMRzdTU1QybExORW4wZ0I4TjBLMjlZczRkMFN4QkhKalptQWFGdzRZRF9YLXV0bHZ5cTFWQjlEUXlSRGZYZ2JwT0l4eUdjS2tQQjFuaUx0WlBnRmxIYUJreTVobWJJR1FzajYyV3VpR3o4d1BybjJ0bVY4akYzdGhSX0xVWjk5cUlUSzdUWnhabVlLTDJBaEJvU0hEUjJhU1hwWTVzTy1hT0lBeDNWT1lJRTdKOHIyOFIxczFkbjBPd2c1NnBnV2pvNWxkLVVMMVgzV0dzbFVPblYxNXpqaGljcDJvQkFfVNIBugJBVV95cUxNcXZkcmlWMlZxRFRKQXh5RmpoZmU4RlI5dGFXemtqVGxnZ2U1WlRjUlZuVzJfd2NUaXc4VGc0SFhFTmJMMnc5X0owOGFCMUoxVGZ4cU55TUFLOXZrU1c1Z1VNZTN5NjN4SDlqRUtMS0hGdndsU19TelZncEVZS29nM25fVUU1ak1MbWV1ZXNBZGVISlU5c25QNWtIRC01YV9VMDBmV2E5RnIwWmRZZ251ZHRFWUduZHdTWXh4RW5qd0Y4cTlBc0FKTTdGNm9RQ1pGZnVRc3k2VDViLWZ4YWJTbVNER0pSMHpPV1RJcmpDb0ZUaHI0RVVXNm9fOGdQZ3JWWWw3TjNleHctaHQ4Y3NKeVJfWE4zM0ljX0FLUmhWOG55MmFNTjlQR0lweHBtNUpQZVNKUkZpYkV0Zw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "description": "Anthropic relève son évaluation des risques catastrophiques liés à l'IA, son directeur général critique les di Boursorama"
+      "title": "Quatre États poursuivent les géants de l’IA : qui doit décider qu’un modèle est suffisamment sûr? - Branchez-Vous",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUk5FWnBwUDJNalF2ZkdfTURpQ3lYQWhySXNialNMNUxETkthZDFUeHpwVzJDU0lxNkJZdFRGYTVMMGhiNzdnWWgwa1F6NkE2bHFER0I4YjF0Umo2RTNUcDlWR3hVU0YtbjhtUG1paHVHTHRETy1NT0hXQmRVTTE5MjVLZ9IBiwFBVV95cUxQMnhJQmF5aFJabElBRV9MZjQ3NVR0R1ZVZlpJRWxLVExfN0pFeHVMU3Q4bEZ1LXBlXzhWeUM1LVk1Z3I0d01xSFpfbzV4NVhkQ0d6dEJlN1Qzd0tvbUNDeXQ0RnFpZnhobmVuaDFNV2tncXpvRWkxOVRId01pMGtBbjFVTkw5azFDR25N?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "description": "Quatre États poursuivent les géants de l’IA : qui doit décider qu’un modèle est suffisamment sûr? Branchez-Vous"
     },
     {
-      "title": "Anthropic affirme que les risques \"catastrophiques\" liés à l'IA se sont accrus depuis sa dernière évaluation, et interdit à ses clients d'utiliser Claude pour développer des techniques de cryptanalyse - Developpez.com",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQVTJGWFBHVHc4cEExeWl6eWp1dE14MF9qMTBXYndlUXEyQl9xQzZXVXdSajVka2xKT3Y5aGxlTFFFTExRMmhmNWxCS0VidGxVUWxzd2dVTnFZSk1JMGZjek9TRVhDQ1VuLXQyS0NUUWE4Qm56S1dsdWRYZy1lQ1N4TDIwTlJaaXh1T3lBdzRFU0hOOXc3elhFZ2pSTkpHOWdPNWxHUlZpZk13TXlfZHlWemJjZkNNZm9KMFR6ankwUndONGlXcF9fczRDalNIdVBxb0VzamU3SV9hV3hjS0lkcEw4VkJWTmc3bGstX3hkOV9WUFhZUW5xWmNSbDl4RGVpd3g5dlFjSm5GV04yQURWRUFSSENuWEVqVEJ0US1ITl9DU3BONU55X2J2RGwteHdPRk5fcmlyclQxRjFPY185SnBocmNmVUNrWWtTakNYazkxVEkyd3VZQXBsS3hzVEhOYkZYQmZvdGstTUdRZzFxMm9VVm5YQdIB-wJBVV95cUxPNkZhVWxTVHl4RjVObTdldTMzYTYtWV9Fdlc2VkgtQUhFQl9LNWpJWktYLTFQdy1WT0NtbU02ejBCSTAxeTRTa3hZUDZKX3lTODFuaWJETTQ5NWJubjZndkNGWnlfeVpUVVlRd1I0NXFKbHZOMXZVSGhtY0pXV3NkNVhvbDNFVExoX0JGaExGMUhzSVNqX2c0R0kzdzNGOU9ueERjdHp1TUdvZDhyaklHN0xpSVhHVHBMaDk2QkdrSVV1YXpMbGpKMTc3V2tCTUN6elRHZC0wUTlpdTZtYjRTTGdZRG1SSVNScll5a1BRaXZEVjNTOGZCV0VoQXVmYWdhYVpnelpOMEwzalNaaFM3NzdSdnFQQ2JYS3BnWV9ObEtUZm5JS1NoTHZ3S1F2eUtYeFRGV256Y3VqVWRBdXNBUlNaUjY1X2tVNzZkM0gyNGZLd0szREQ0QmNpTG5wX1FNOUZaajdmT1d2WjF3REtHZUstY2ZBdHFJN1Rz?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
-      "description": "Anthropic affirme que les risques \"catastrophiques\" liés à l'IA se sont accrus depuis sa dernière évaluation, et interdit à ses clients d'utiliser Claude pour développer des techniques de cryptanalyse Developpez.com"
+      "title": "Dario Amodei situe le risque d'extinction par l'IA sous 10 % - Brief IA",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDVrdEpOVlA0LUhRdHgxcUlJZnpkbmUxdG9XQkw2LUJTb2p4Ty1ObFBsODFXNjZPN015MDZyYkdGRG1jSUpucGU1OXhJZGx5T2QxWlpDYnV1Y3BlalZkWUx1ME9hbW9WWEpyeGxqZm51czBXRS1yYUVncGNlUFpmQzhBTEh3S3VQczlzeGpqdmJxYTQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 15:04:56 GMT",
+      "description": "Dario Amodei situe le risque d'extinction par l'IA sous 10 % Brief IA"
+    },
+    {
+      "title": "Pourquoi CrowdStrike veut racheter Zscaler, et ce que l’Europe risque d’y perdre - InformatiqueNews",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2YzcDdPY1RaVG8xMFpEUklsZFoyaTVhVjk2YzNtZm9ubjhnWEF2N1pxc2FSS2ljejZPTDBnX0lIQmVmVUpSRnlrb3BXdWpmY0pDeURDSzRuRFgxYkJxLWpwaUg1cnVRck5hTVVGVDRhTVBvWVhkQ2NoYWFvTVhRZmlPdU9HWkk?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "description": "Pourquoi CrowdStrike veut racheter Zscaler, et ce que l’Europe risque d’y perdre InformatiqueNews"
     },
     {
       "title": "Près de Nantes : ce nouveau site permet de faire des listes de cadeaux en ligne gratuites et « sans risque de doublon » - Actu.fr",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQko4Ty1hU1VXem5keTVVSzluWks1dGp5TjFWcHU1RnhDeVBKbHhycEZWazYtcEgza0UwUVFkZEpzODd0dVdKdE9VUXVTNW5XX2IyZTJNRE5PUDFHWlQwQXhMT3ZWNTA2TUpkd3VBVFA0RGtJYnlZd2h0dmo0WTY2anJXVmhHQUt4ZEZoZWotR2d0d05TcnNUY21SRXhUdEFxVVNuNTdocENYUXVtTi1xVkhpZVZsejhpUkd4VVYyMmRmRnVUQmljSndhNDRmRUhEMGlZRGtLUHd2UWJtdW8waXo5WVJtSGktZ2NCZEpqb3B5VGNsQVpuUjg0MXF4QjVJejFreU5DZEpfUkVzT1E?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 10:48:18 GMT",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "description": "Près de Nantes : ce nouveau site permet de faire des listes de cadeaux en ligne gratuites et « sans risque de doublon » Actu.fr"
+    },
+    {
+      "title": "La sécurité de l’IA ne peut pas attendre - Microsoft Source",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2xPaW1rT1hDSUhNY0dzWTdsYXo2eDlRQmlGejBRRDRlOHJ2UGJjN3dRRTNDSDZKdmZ1LUh3RkVORnVHM05MZDlMN0RwN2ZBMUtkZHNMMW5QRmNpZVI0SGl2SzB0WF84UHNrVmNxQ0ZpS00zR1JOZjNsZXZ4SWV4LXoyVG5EdWtfbHRhajRKcnFQNnJnR2IzV1RjTnQxcGNZN3c?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "description": "La sécurité de l’IA ne peut pas attendre Microsoft Source"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google et Meta poursuivis par 4 États américains pour bloquer leurs IA à haut risque - Clubic.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUlozTm1jTnoyVmtuTTRKR01jb2lNUWV6NF9UR3lkVVlhQWdMTlpzczF6Rk8zaWZLbDBEbm41WkhObUVGckZabzc1anBMaHZfNlhIQlVOTGVRNFNXd015STdYSTdwQUlBWkFlMG1XWHE0TXFUNks1Y091NWI1TEo2U2Z4SG1TaHBjQThBZ3ViRE9rZEVyQjZ1OGVkWnpJa290RnJJcUR1SFdNbW1LZmFwcnJOSVdFcnNWTnNGcURZYWtWeGR4WlZTemo4NlNrQXpLNmJBRVVnbmVIeWhw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 09:44:00 GMT",
+      "description": "OpenAI, Anthropic, Google et Meta poursuivis par 4 États américains pour bloquer leurs IA à haut risque Clubic.com"
     }
   ]
 }
